@@ -1,0 +1,46 @@
+[
+  {
+  "id": 200,
+  "title": " AUX HOIK SINGAI HU KHAING SIYEIX",
+  "subtitle": "Lord, I’m Coming Home",
+  "key": "C Major",
+  "meter": "6.6.6",
+    "verses": [
+      {
+        "verseNo": 1,
+        "lyrics": [
+          "Aux hoik si ngai hu khaing Si yeix, Sang deeh hoek",
+          "Aux hoik som yuh bawg yam tom nie, Sang deeh hoek",
+          "Aux hoik sak lawg daux krax phi map, Sang deeh hoek",
+          "Aux kied koe krax khi rhawm khi rhi, Sang deeh hoek"
+        ]
+      },
+      {
+        "verseNo": 2,
+        "lyrics": [
+          "yam in, Aux hoik rehung hu daux krax phi map,",
+          "yam in, Ka daux phi map aux kied khi rhawm,",
+          "yam, Sang cu nghiiet ka gum lox Maix khaing,",
+          "yam in, Deeh kieh aux mawh pwi pa khraox liak,"
+        ]
+      },
+      {
+        "verseNo": 3,
+        "lyrics": [
+          "Khrit, aux sang deeh hoek,",
+          "Khrit, aux sang deeh hoek,    Aux sang hoek ka nyiiex",
+          "Khrit, aux sang deeh hoek,",
+          "Khrit, aux sang deeh hoek,"
+        ],
+        "timing" : "Deeh Rhax"
+      },
+      {
+        "verseNo": 4,
+        "lyrics": [
+          "Maix, Ang lai sang lud hu, Aux sang ot daux",
+          "pa moh Maix, Khrit, aux sang deeh hoek."
+        ]
+      }
+    ]
+ }
+]
