@@ -22,8 +22,8 @@ class _ContentsState extends State<Contents> {
   double _baseFontScale = 1.0;
   static const double _minScale = 0.6;
   static const double _maxScale = 2.2;
-  bool _scaling = false;
 
+  bool _isScaling = false;
   bool _isBookmarked = false;
 
   @override
@@ -63,9 +63,7 @@ class _ContentsState extends State<Contents> {
     if (!mounted) return;
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
-        content: Text(
-          _isBookmarked ? "Bookmark removed" : "Bookmarked!",
-        ),
+        content: Text(_isBookmarked ? "Bookmarked!" : "Bookmark removed"),
       ),
     );
   }
@@ -109,107 +107,89 @@ class _ContentsState extends State<Contents> {
       child: Stack(
         children: [
           GestureDetector(
+            behavior: HitTestBehavior.opaque, // ✅ capture pinch anywhere
             onScaleStart: (_) {
-              _scaling = true;
-              _baseFontScale = _fontScale;
+              setState(() {
+                _isScaling = true;
+                _baseFontScale = _fontScale; // ✅ reset baseline every gesture
+              });
             },
             onScaleUpdate: (details) {
-              if (details.pointerCount > 1) {
-                setState(() {
-                  _fontScale = (_baseFontScale * details.scale)
-                      .clamp(_minScale, _maxScale);
-                });
+              // ✅ Let Flutter handle scale; it already means “pinch”
+              final next = (_baseFontScale * details.scale)
+                  .clamp(_minScale, _maxScale);
+
+              if (next != _fontScale) {
+                setState(() => _fontScale = next);
               }
             },
-            onScaleEnd: (_) => _scaling = false,
-            child: NotificationListener<ScrollNotification>(
-              onNotification: (_) => _scaling,
-              child: SingleChildScrollView(
-                child: Padding(
-                  padding: EdgeInsets.symmetric(
-                    horizontal: SizeConfig.fontSize(20),
-                    vertical: SizeConfig.fontSize(12),
-                  ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      /// --- TITLE ---
-                      Center(
-                        child: Column(
-                          children: [
-                            Text(
-                              song.title,
-                              style: verseNumStyle.copyWith(
-                                fontSize: verseNumStyle.fontSize! + 2,
-                              ),
-                              textAlign: TextAlign.center,
+            onScaleEnd: (_) {
+              setState(() => _isScaling = false);
+            },
+            child: SingleChildScrollView(
+              // ✅ stop scroll while pinching so it won't fight your gesture
+              physics: _isScaling
+                  ? const NeverScrollableScrollPhysics()
+                  : const BouncingScrollPhysics(),
+              child: Padding(
+                padding: EdgeInsets.symmetric(
+                  horizontal: SizeConfig.fontSize(20),
+                  vertical: SizeConfig.fontSize(12),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Center(
+                      child: Column(
+                        children: [
+                          Text(
+                            song.title,
+                            style: verseNumStyle.copyWith(
+                              fontSize: verseNumStyle.fontSize! + 2,
                             ),
-                            if (song.subtitle != null &&
-                                song.subtitle!.trim().isNotEmpty)
-                              Padding(
-                                padding:
-                                    const EdgeInsets.only(top: 6, bottom: 16),
-                                child: Text(
-                                  song.subtitle!,
-                                  style: verseTextStyle.copyWith(
-                                    fontSize:
-                                        verseTextStyle.fontSize! - 2,
-                                    fontWeight: FontWeight.w400,
-                                  ),
-                                  textAlign: TextAlign.center,
+                            textAlign: TextAlign.center,
+                          ),
+                          if (song.subtitle != null &&
+                              song.subtitle!.trim().isNotEmpty)
+                            Padding(
+                              padding: const EdgeInsets.only(top: 6, bottom: 16),
+                              child: Text(
+                                song.subtitle!,
+                                style: verseTextStyle.copyWith(
+                                  fontSize: verseTextStyle.fontSize! - 2,
+                                  fontWeight: FontWeight.w400,
                                 ),
+                                textAlign: TextAlign.center,
                               ),
-                          ],
-                        ),
+                            ),
+                        ],
                       ),
+                    ),
 
-                      /// --- VERSES ---
-                      for (final verse in song.verses) ...[
-                        Text(
-                          "V${verse.verseNo}",
-                          style: verseNumStyle,
+                    for (final verse in song.verses) ...[
+                      Text("V${verse.verseNo}", style: verseNumStyle),
+                      SizedBox(height: SizeConfig.fontSize(8) * _fontScale),
+
+                      for (final line in verse.lyrics)
+                        Padding(
+                          padding: const EdgeInsets.symmetric(vertical: 6),
+                          child: Text(line, style: verseTextStyle),
                         ),
-                        SizedBox(
-                            height:
-                                SizeConfig.fontSize(8) * _fontScale),
 
-                        for (final line in verse.lyrics)
-                          Padding(
-                            padding:
-                                const EdgeInsets.symmetric(vertical: 6),
-                            child: Text(
-                              line,
-                              style: verseTextStyle,
-                            ),
-                          ),
-
-                        /// ⏱ TIMING AT END OF VERSE
-                        if (verse.timing != null &&
-                            verse.timing!.trim().isNotEmpty)
-                          Padding(
-                            padding: const EdgeInsets.only(
-                              top: 6,
-                              left: 12,
-                            ),
-                            child: Text(
-                              verse.timing!,
-                              style: timingStyle,
-                            ),
-                          ),
-
-                        SizedBox(
-                          height:
-                              SizeConfig.fontSize(26) * _fontScale,
+                      if (verse.timing != null && verse.timing!.trim().isNotEmpty)
+                        Padding(
+                          padding: const EdgeInsets.only(top: 6, left: 12),
+                          child: Text(verse.timing!, style: timingStyle),
                         ),
-                      ],
+
+                      SizedBox(height: SizeConfig.fontSize(26) * _fontScale),
                     ],
-                  ),
+                  ],
                 ),
               ),
             ),
           ),
 
-          /// --- BOOKMARK BUTTON ---
           Positioned(
             right: 24,
             bottom: bottomNavHeight + 20,
@@ -219,9 +199,7 @@ class _ContentsState extends State<Contents> {
               onPressed: _toggleBookmark,
               backgroundColor: Colors.white,
               child: Icon(
-                _isBookmarked
-                    ? Icons.bookmark
-                    : Icons.bookmark_border,
+                _isBookmarked ? Icons.bookmark : Icons.bookmark_border,
                 color: Colors.deepPurple,
               ),
             ),
