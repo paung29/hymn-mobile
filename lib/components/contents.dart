@@ -178,7 +178,7 @@ class _ContentsState extends State<Contents> {
 
                       if (verse.timing != null && verse.timing!.trim().isNotEmpty)
                         Padding(
-                          padding: const EdgeInsets.only(top: 6, left: 12),
+                           padding: const EdgeInsets.only(top: 6, left: 12),
                           child: Text(verse.timing!, style: timingStyle),
                         ),
 
