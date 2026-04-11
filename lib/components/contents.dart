@@ -170,10 +170,27 @@ class _ContentsState extends State<Contents> {
                       Text("V${verse.verseNo}", style: verseNumStyle),
                       SizedBox(height: SizeConfig.fontSize(8) * _fontScale),
 
-                      for (final line in verse.lyrics)
+                      for (final line in verse.lines)
                         Padding(
                           padding: const EdgeInsets.symmetric(vertical: 6),
-                          child: Text(line, style: verseTextStyle),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(line.main, style: verseTextStyle),
+                              if (line.harmony != null && line.harmony!.trim().isNotEmpty)
+                                Padding(
+                                  padding: const EdgeInsets.only(left: 20, top: 2),
+                                  child: Text(
+                                    line.harmony!,
+                                    style: verseTextStyle.copyWith(
+                                      fontSize: verseTextStyle.fontSize! - 1,
+                                      fontStyle: FontStyle.italic,
+                                      color: Colors.grey[700],
+                                    ),
+                                  ),
+                                ),
+                            ],
+                          ),
                         ),
 
                       if (verse.timing != null && verse.timing!.trim().isNotEmpty)

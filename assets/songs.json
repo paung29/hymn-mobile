@@ -1,55 +1,53 @@
 [
   {
   "id": 200,
-  "title": " AUX HOIK SINGAI HU KHAING SIYEIX",
+  "title": "AUX HOIK SINGAI HU KHAING SIYEIX",
   "subtitle": "Lord, I’m Coming Home",
   "key": "C Major",
   "meter": "6.6.6",
-    "verses": [
-      {
-        "verseNo": 1,
-        "lyrics": [
-          "Aux hoik si ngai hu khaing Si yeix, Sang deeh hoek",
-          "yam in, Aux hoik rehung hu daux krax phi map,",
-          "Khrit, aux sang deeh hoek,",
-          "Maix, Ang lai sang lud hu, Aux sang ot daux",
-          "pa moh Maix, Khrit, aux sang deeh hoek."
-        ]
-      },
-      {
-        "verseNo": 2,
-        "lyrics": [
-          "Aux hoik som yuh bawg yam tom nie, Sang deeh hoek",
-          "yam in, Ka daux phi map aux kied khi rhawm,",
-          "Khrit, aux sang deeh hoek,    Aux sang hoek ka nyiiex",
-          "Maix, Ang lai sang lud hu, Aux sang ot daux",
-          "pa moh Maix, Khrit, aux sang deeh hoek."
-        ]
-      },
-      {
-        "verseNo": 3,
-        "lyrics": [
-          "Aux hoik sak lawg daux krax phi map, Sang deeh hoek",
-          "yam, Sang cu nghiiet ka gum lox Maix khaing,",
-          "Khrit, aux sang deeh hoek,",
-          "Maix, Ang lai sang lud hu, Aux sang ot daux",
-          "pa moh Maix, Khrit, aux sang deeh hoek."
-        ],
-        "timing" : "Deeh Rhax"
-      },
-      {
-        "verseNo": 4,
-        "lyrics": [
-          "Aux kied koe krax khi rhawm khi rhi, Sang deeh hoek",
-          "yam in, Deeh kieh aux mawh pwi pa khraox liak,",
-          "Khrit, aux sang deeh hoek,",
-          "Maix, Ang lai sang lud hu, Aux sang ot daux",
-          "pa moh Maix, Khrit, aux sang deeh hoek."
-        ]
-      }
-    ]
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Aux hoik si ngai hu khaing Si yeix, Sang deeh hoek" },
+        { "main": "yam in, Aux hoik rehung hu daux krax phi map," },
+        { "main": "Khrit, aux sang deeh hoek," },
+        { "main": "Maix, Ang lai sang lud hu, Aux sang ot daux" },
+        { "main": "pa moh Maix, Khrit, aux sang deeh hoek." }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Aux hoik som yuh bawg yam tom nie, Sang deeh hoek" },
+        { "main": "yam in, Ka daux phi map aux kied khi rhawm," },
+        { "main": "Khrit, aux sang deeh hoek,    Aux sang hoek ka nyiiex" },
+        { "main": "Maix, Ang lai sang lud hu, Aux sang ot daux" },
+        { "main": "pa moh Maix, Khrit, aux sang deeh hoek." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Aux hoik sak lawg daux krax phi map, Sang deeh hoek" },
+        { "main": "yam, Sang cu nghiiet ka gum lox Maix khaing," },
+        { "main": "Khrit, aux sang deeh hoek," },
+        { "main": "Maix, Ang lai sang lud hu, Aux sang ot daux" },
+        { "main": "pa moh Maix, Khrit, aux sang deeh hoek." }
+      ]
+    },
+    {
+      "verseNo": 4,
+      "lines": [
+        { "main": "Aux kied koe krax khi rhawm khi rhi, Sang deeh hoek" },
+        { "main": "yam in, Deeh kieh aux mawh pwi pa khraox liak," },
+        { "main": "Khrit, aux sang deeh hoek," },
+        { "main": "Maix, Ang lai sang lud hu, Aux sang ot daux" },
+        { "main": "pa moh Maix, Khrit, aux sang deeh hoek." }
+      ]
+    }
+  ]
  },
-
  {
   "id": 201,
   "title": "AUX DEUH PHIMAP PIANG YESUX",
@@ -59,48 +57,47 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Aux deuh phi map piang Ye sux, Kawn Yung Si yiex si",
-        "ngax, Nawh teei khawm uik mai kieh aux luan khaing",
-        "pa seeing pa brai, Aux viex phi map ka Ye sux",
-        "Keih Nawh si grhah khawm uik, Ka daux nham Nawh",
-        "pa jiet mhawm, Mai kieh aux paing si ngaox."
+      "lines": [
+        { "main": "Aux deuh phi map piang Ye sux, Kawn Yung Si yiex si" },
+        { "main": "ngax, Nawh teei khawm uik mai kieh aux luan khaing" },
+        { "main": "pa seeing pa brai, Aux viex phi map ka Ye sux" },
+        { "main": "Keih Nawh si grhah khawm uik, Ka daux nham Nawh" },
+        { "main": "pa jiet mhawm, Mai kieh aux paing si ngaox." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Can lo aux deuh piang Ye sux, Hoik grum koe mai Nawh",
-        "heue, Nawh cox jhawm saux aux moi uik, Nawh taoh",
-        "ka ju aux heue, Aux deuh khawm uik piang Ye sux",
-        "Kraung cien mai pa khi rhawm, Nawh kieh aux luan",
-        "khaing khawmm uik, Nawh teem aux yam khi rhawm."
+      "lines": [
+        { "main": "Can lo aux deuh piang Ye sux, Hoik grum koe mai Nawh" },
+        { "main": "heue, Nawh cox jhawm saux aux moi uik, Nawh taoh" },
+        { "main": "ka ju aux heue, Aux deuh khawm uik piang Ye sux" },
+        { "main": "Kraung cien mai pa khi rhawm, Nawh kieh aux luan" },
+        { "main": "khaing khawmm uik, Nawh teem aux yam khi rhawm." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Ju aux pon laux piang Ye sux, Ju aux pa taug in",
-        "heue, Taix khawn dawm Nawh kawm aux kah, Aux neung",
-        "piang naok Nawh heue, Aux moh ceu kaux Ye sux an,",
-        "Cao Khrit “E man noe lax,” Awm pa si oe",
-        "baux piang bhaung, Ceu kaux Nawh hu ku dauh."
+      "lines": [
+        { "main": "Ju aux pon laux piang Ye sux, Ju aux pa taug in" },
+        { "main": "heue, Taix khawn dawm Nawh kawm aux kah, Aux neung" },
+        { "main": "piang naok Nawh heue, Aux moh ceu kaux Ye sux an," },
+        { "main": "Cao Khrit “E man noe lax,” Awm pa si oe" },
+        { "main": "baux piang bhaung, Ceu kaux Nawh hu ku dauh." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Aux si mie awm Ye sux heue, Pa tiiem rhawm chix moh",
-        "kah, Aux si mie awm Ye sux heue, Kawn Si",
-        "yiex pa si ngax, Aux si mie ot mai Ye sux,",
-        "Ot greung pwi piang rao ma, Rhax lai mai kawn",
-        "cau Si yiex, Yaog yaw ceu kaux Nawh kah."
+      "lines": [
+        { "main": "Aux si mie awm Ye sux heue, Pa tiiem rhawm chix moh" },
+        { "main": "kah, Aux si mie awm Ye sux heue, Kawn Si" },
+        { "main": "yiex pa si ngax, Aux si mie ot mai Ye sux," },
+        { "main": "Ot greung pwi piang rao ma, Rhax lai mai kawn" },
+        { "main": "cau Si yiex, Yaog yaw ceu kaux Nawh kah." }
       ]
     }
   ]
- },
-
- {
+},
+{
   "id": 202,
   "title": "KOE LAWG SON TESUX DAUX MAIX LIE?",
   "subtitle": "Have You Any Room for Jesus?",
@@ -109,49 +106,47 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Koe lawg son Ye sux daux maix lie? Nawh Cao klawm ka",
-        "phi map maix, Yam gleux Nawh si viex mhaing ti laig,",
-        "Ang maix pon kieh Nawh laig lie?",
-        "ting bwan son, cox dee ot maix nghiiet ka Nawh, Paoh si viex",
-        "daux rhawmrhi maix heue, Yam koe bawg yam kieh laig heue."
+      "lines": [
+        { "main": "Koe lawg son Ye sux daux maix lie? Nawh Cao klawm ka" },
+        { "main": "phi map maix, Yam gleux Nawh si viex mhaing ti laig," },
+        { "main": "Ang maix pon kieh Nawh laig lie?" },
+        { "main": "ting bwan son, cox dee ot maix nghiiet ka Nawh, Paoh si viex" },
+        { "main": "daux rhawmrhi maix heue, Yam koe bawg yam kieh laig heue." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Keud ngie son ot kaux tix nong lie? Son Khrit ang maix",
-        "doh keud lie? Nawh hoik kham ti yum son ju maix,",
-        "Dee laig ti ot ang koe lie? Si miang Ye sux pa",
-        "ting bwan son, cox dee ot maix nghiiet ka Nawh, Paoh si viex",
-        "daux rhawmrhi maix heue, Yam koe bawg yam kieh laig heue."
-      ],
-      "timing": "Deeh Rhax"
+      "lines": [
+        { "main": "Keud ngie son ot kaux tix nong lie? Son Khrit ang maix" },
+        { "main": "doh keud lie? Nawh hoik kham ti yum son ju maix," },
+        { "main": "Dee laig ti ot ang koe lie? Si miang Ye sux pa" },
+        { "main": "ting bwan son, cox dee ot maix nghiiet ka Nawh, Paoh si viex" },
+        { "main": "daux rhawmrhi maix heue, Yam koe bawg yam kieh laig heue." }
+      ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Koe bawg yam maix son Ye sux lie? Ka daux bwan son,",
-        "Nawh kok maix, Bawg yam sang rieb kah, mawh si ngaix,",
-        "Pa sax bawgyam tag sang luan",
-        "ting bwan son, cox dee ot maix nghiiet ka Nawh, Paoh si viex",
-        "daux rhawmrhi maix heue, Yam koe bawg yam kieh laig heue."
+      "lines": [
+        { "main": "Koe bawg yam maix son Ye sux lie? Ka daux bwan son," },
+        { "main": "Nawh kok maix, Bawg yam sang rieb kah, mawh si ngaix," },
+        { "main": "Pa sax bawgyam tag sang luan" },
+        { "main": "ting bwan son, cox dee ot maix nghiiet ka Nawh, Paoh si viex" },
+        { "main": "daux rhawmrhi maix heue, Yam koe bawg yam kieh laig heue." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Tawx dee ot mai bawg yam son Khrit, Phan bawg yam cie",
-        "Si yeix lian, Maix tag deeh pon krax laux rhawm heue.",
-        "Khrit kawx ang lai kok ka maix.",
-        "ting bwan son, cox dee ot maix nghiiet ka Nawh, Paoh si viex",
-        "daux rhawmrhi maix heue, Yam koe bawg yam kieh laig heue."
+      "lines": [
+        { "main": "Tawx dee ot mai bawg yam son Khrit, Phan bawg yam cie" },
+        { "main": "Si yeix lian, Maix tag deeh pon krax laux rhawm heue." },
+        { "main": "Khrit kawx ang lai kok ka maix." },
+        { "main": "ting bwan son, cox dee ot maix nghiiet ka Nawh, Paoh si viex" },
+        { "main": "daux rhawmrhi maix heue, Yam koe bawg yam kieh laig heue." }
       ]
     }
   ]
- },
-
- {
+},
+{
   "id": 203,
   "title": "AUX DEUH KHAWM UIK MAI YESUX",
   "subtitle": "I Left it All With Jesus",
@@ -160,52 +155,51 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Aux deuhkhawm uik mai Ye sux hoik rehung heue, Phi map",
-        "mai pa khi rhawm deuh piang Nawh, Yam yum rhawm aux",
-        "yaox Nawh piang khaox lhak, Mai mhong lox awn a Nawh",
-        "Mawh son maix, Pa khi rhawm aux khawm uik",
-        "hoik luan tan, ngaix gaux rhawm, Pa khi rhawm aux",
-        "khawm uik hoik luan tan, ngaix gaux rhawm."
+      "lines": [
+        { "main": "Aux deuhkhawm uik mai Ye sux hoik rehung heue, Phi map" },
+        { "main": "mai pa khi rhawm deuh piang Nawh, Yam yum rhawm aux" },
+        { "main": "yaox Nawh piang khaox lhak, Mai mhong lox awn a Nawh" },
+        { "main": "Mawh son maix, Pa khi rhawm aux khawm uik" },
+        { "main": "hoik luan tan, ngaix gaux rhawm, Pa khi rhawm aux" },
+        { "main": "khawm uik hoik luan tan, ngaix gaux rhawm." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Aux deuhkhawm uik mai Ye sux kheu Nawh chix, Teei ceu",
-        "pa khi rhawm khi rhi khawm uik, Yam lih rawm ngaix",
-        "Nawh chix kieh ex nyiah, Pa khi rhawm Nawh kieh mawh",
-        "pa nyawm rhawm, Yam iak riang aux, phan aux",
-        "neung ka Nawh, baux koe riang, Yam iak riang aux,",
-        "phan aux neung ka Nawh, baox koe riang."
+      "lines": [
+        { "main": "Aux deuhkhawm uik mai Ye sux kheu Nawh chix, Teei ceu" },
+        { "main": "pa khi rhawm khi rhi khawm uik, Yam lih rawm ngaix" },
+        { "main": "Nawh chix kieh ex nyiah, Pa khi rhawm Nawh kieh mawh" },
+        { "main": "pa nyawm rhawm, Yam iak riang aux, phan aux" },
+        { "main": "neung ka Nawh, baux koe riang, Yam iak riang aux," },
+        { "main": "phan aux neung ka Nawh, baox koe riang." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Aux deuhkhawm uik mai Ye sux ku si ngaix, Phan een",
-        "rhawm ka Nawh ang koe oa lhat, Aux hoik yaox dee",
-        "Pon ti laux mai Nawh, Ka daux meung rao ma ka",
-        "piang naok Nawh, koe ceu pa gaux rhawm gaux",
-        "rhi yam ot dex mai Nawh, Koe ceu pa gaux",
-        "rhawm gaux rhi yam ot, dex mai Nawh."
+      "lines": [
+        { "main": "Aux deuhkhawm uik mai Ye sux ku si ngaix, Phan een" },
+        { "main": "rhawm ka Nawh ang koe oa lhat, Aux hoik yaox dee" },
+        { "main": "Pon ti laux mai Nawh, Ka daux meung rao ma ka" },
+        { "main": "piang naok Nawh, koe ceu pa gaux rhawm gaux" },
+        { "main": "rhi yam ot dex mai Nawh, Koe ceu pa gaux" },
+        { "main": "rhawm gaux rhi yam ot, dex mai Nawh." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "O deuhkhawm uik mai Ye sux ju pa taug, Paw krai",
-        "grawng ti blah khaing krai khawm uik, Ku ceu ku cawng",
-        "Nawh giex daux tawm taix, Pa im mai pa yum tag",
-        "nghiiet lox Nawh, Piang naok Piang naok Nawh koe dee ot,",
-        "mawh son maix, O hoek heue, Piang naok Nawh koe",
-        "dee ot, mawh son maix, O hoek heue."
+      "lines": [
+        { "main": "O deuhkhawm uik mai Ye sux ju pa taug, Paw krai" },
+        { "main": "grawng ti blah khaing krai khawm uik, Ku ceu ku cawng" },
+        { "main": "Nawh giex daux tawm taix, Pa im mai pa yum tag" },
+        { "main": "nghiiet lox Nawh, Piang naok Piang naok Nawh koe dee ot," },
+        { "main": "mawh son maix, O hoek heue, Piang naok Nawh koe" },
+        { "main": "dee ot, mawh son maix, O hoek heue." }
       ]
     }
   ]
- },
-
- {
+},
+{
   "id": 204,
   "title": "O, KHRIT SIMIANG, SON IM JU AUX",
   "subtitle": "O Christ, In Thee My Soul Hath Found (None But Christ Can Satisfy)",
@@ -214,49 +208,47 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "O, Khrit Simiang, son im ju aux, Aux yaox ka daux",
-        "Maix khaing, aux sawg dee gaux rhawm nyawm rhawm tix, Dee",
-        "mawh kawx ang lai koe,",
-        "ang koe, Son aux tang dauh ang koe (ang koe), Khawm ju pa",
-        "gaux rhawm, mai krax moh, Koe ngie ka daux Maix Cao."
+      "lines": [
+        { "main": "O, Khrit Simiang, son im ju aux, Aux yaox ka daux" },
+        { "main": "Maix khaing, aux sawg dee gaux rhawm nyawm rhawm tix, Dee" },
+        { "main": "mawh kawx ang lai koe," },
+        { "main": "ang koe, Son aux tang dauh ang koe (ang koe), Khawm ju pa" },
+        { "main": "gaux rhawm, mai krax moh, Koe ngie ka daux Maix Cao." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Son aux ang koe dee laux lee tix, Phan aux luan hu",
-        "khaing Maix, Son aux mawh ngie Maix pa chix leud, Krax",
-        "moh Maix hoik naog heue, Dee fax rhawm aux awm Khrit",
-        "ang koe, Son aux tang dauh ang koe (ang koe), Khawm ju pa",
-        "gaux rhawm, mai krax moh, Koe ngie ka daux Maix Cao."
+      "lines": [
+        { "main": "Son aux ang koe dee laux lee tix, Phan aux luan hu" },
+        { "main": "khaing Maix, Son aux mawh ngie Maix pa chix leud, Krax" },
+        { "main": "moh Maix hoik naog heue, Dee fax rhawm aux awm Khrit" },
+        { "main": "ang koe, Son aux tang dauh ang koe (ang koe), Khawm ju pa" },
+        { "main": "gaux rhawm, mai krax moh, Koe ngie ka daux Maix Cao." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Pa ih pa un ka piang hak tiex, Son aux dee sak",
-        "ang koe, Aux sawg pa gaux rhawm piang hak tiex, Dee",
-        "pa fax rhawm ang koe,",
-        "ang koe, Son aux tang dauh ang koe (ang koe), Khawm ju pa",
-        "gaux rhawm, mai krax moh, Koe ngie ka daux Maix Cao."
-      ],
-      "timing": "Deeh Rhax"
+      "lines": [
+        { "main": "Pa ih pa un ka piang hak tiex, Son aux dee sak" },
+        { "main": "ang koe, Aux sawg pa gaux rhawm piang hak tiex, Dee" },
+        { "main": "pa fax rhawm ang koe," },
+        { "main": "ang koe, Son aux tang dauh ang koe (ang koe), Khawm ju pa" },
+        { "main": "gaux rhawm, mai krax moh, Koe ngie ka daux Maix Cao." }
+      ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Aux sawg ngie ka sin hak tiex khaing, Bwan son khrit ang",
-        "doh keud, Ngai pa dug aux, Khrit hoik plak kah, Kieh",
-        "aux tawng bwan son Nawh,",
-        "ang koe, Son aux tang dauh ang koe (ang koe), Khawm ju pa",
-        "gaux rhawm, mai krax moh, Koe ngie ka daux Maix Cao."
+      "lines": [
+        { "main": "Aux sawg ngie ka sin hak tiex khaing, Bwan son khrit ang" },
+        { "main": "doh keud, Ngai pa dug aux, Khrit hoik plak kah, Kieh" },
+        { "main": "aux tawng bwan son Nawh," },
+        { "main": "ang koe, Son aux tang dauh ang koe (ang koe), Khawm ju pa" },
+        { "main": "gaux rhawm, mai krax moh, Koe ngie ka daux Maix Cao." }
       ]
     }
   ]
- },
- 
- {
+},
+{
   "id": 205,
   "title": "AUX MHONG LOX PA MHAWM MAIX",
   "subtitle": "I Hear Thy Welcome Voice",
@@ -265,69 +257,67 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Aux mhong lox pa mhawm Maix, Pa kok aux hoek",
-        "ka Tix, Ti si grhah daux nham jiet mhawm Maix,",
-        "Pa lih ka Kha va ri.",
-        "eue, Hoek ka Maix yam in, Si grhah aux daux",
-        "nham Maix ceeix, Pa lih ka Kha va ri."
+      "lines": [
+        { "main": "Aux mhong lox pa mhawm Maix, Pa kok aux hoek" },
+        { "main": "ka Tix, Ti si grhah daux nham jiet mhawm Maix," },
+        { "main": "Pa lih ka Kha va ri." },
+        { "main": "eue, Hoek ka Maix yam in, Si grhah aux daux" },
+        { "main": "nham Maix ceeix, Pa lih ka Kha va ri." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Yam hoek, viang seeing iak riang, Maix keih aux koe",
-        "riang heue, Maix si grhah pa seeing brai uik khaing,",
-        "Mai kieh aux si ngax heue.",
-        "eue, Hoek ka Maix yam in, Si grhah aux daux",
-        "nham Maix ceeix, Pa lih ka Kha va ri."
+      "lines": [
+        { "main": "Yam hoek, viang seeing iak riang, Maix keih aux koe" },
+        { "main": "riang heue, Maix si grhah pa seeing brai uik khaing," },
+        { "main": "Mai kieh aux si ngax heue." },
+        { "main": "eue, Hoek ka Maix yam in, Si grhah aux daux" },
+        { "main": "nham Maix ceeix, Pa lih ka Kha va ri." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Mawh Ye sux pa kok aux, Ti yum rhawm chix",
-        "moh kah, Keih keud pot, nhim rhawm, mai een rhawm,",
-        "Piang hak tiex mai rao ma. Aux hoek Si miang",
-        "eue, Hoek ka Maix yam in, Si grhah aux daux",
-        "nham Maix ceeix, Pa lih ka Kha va ri."
-      ],
-      "timing": "Deeh Rhax"
+      "lines": [
+        { "main": "Mawh Ye sux pa kok aux, Ti yum rhawm chix" },
+        { "main": "moh kah, Keih keud pot, nhim rhawm, mai een rhawm," },
+        { "main": "Piang hak tiex mai rao ma. Aux hoek Si miang" },
+        { "main": "eue, Hoek ka Maix yam in, Si grhah aux daux" },
+        { "main": "nham Maix ceeix, Pa lih ka Kha va ri." }
+      ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Mawh Ye sux kieh aux tawng, Khaing pa ting bwan",
-        "daux aux, Nawh tawx bwan ti bawg hoik ti bawg,",
-        "Dee ting phi map glang ka.",
-        "eue, Hoek ka Maix yam in, Si grhah aux daux",
-        "nham Maix ceeix, Pa lih ka Kha va ri."
+      "lines": [
+        { "main": "Mawh Ye sux kieh aux tawng, Khaing pa ting bwan" },
+        { "main": "daux aux, Nawh tawx bwan ti bawg hoik ti bawg," },
+        { "main": "Dee ting phi map glang ka." },
+        { "main": "eue, Hoek ka Maix yam in, Si grhah aux daux" },
+        { "main": "nham Maix ceeix, Pa lih ka Kha va ri." }
       ]
     },
     {
       "verseNo": 5,
-      "lyrics": [
-        "Rhawm hoik luan mai moh Nawh, Nawh kieh kix tawng",
-        "mhawm mhawm, Can pa hoik krai daux gum lox Nawh,",
-        "Phan yum rhawm rawg tag pon.",
-        "eue, Hoek ka Maix yam in, Si grhah aux daux",
-        "nham Maix ceeix, Pa lih ka Kha va ri."
+      "lines": [
+        { "main": "Rhawm hoik luan mai moh Nawh, Nawh kieh kix tawng" },
+        { "main": "mhawm mhawm, Can pa hoik krai daux gum lox Nawh," },
+        { "main": "Phan yum rhawm rawg tag pon." },
+        { "main": "eue, Hoek ka Maix yam in, Si grhah aux daux" },
+        { "main": "nham Maix ceeix, Pa lih ka Kha va ri." }
       ]
     },
     {
       "verseNo": 6,
-      "lyrics": [
-        "Nawb ka nham chix taoh an, Nawb ka bwan chix",
-        "taoh ex, Yaog yaw Si miang ex Cao Khrit an,",
-        "Pa Riieng mai Pa Rah ex.",
-        "eue, Hoek ka Maix yam in, Si grhah aux daux",
-        "nham Maix ceeix, Pa lih ka Kha va ri."
+      "lines": [
+        { "main": "Nawb ka nham chix taoh an, Nawb ka bwan chix" },
+        { "main": "taoh ex, Yaog yaw Si miang ex Cao Khrit an," },
+        { "main": "Pa Riieng mai Pa Rah ex." },
+        { "main": "eue, Hoek ka Maix yam in, Si grhah aux daux" },
+        { "main": "nham Maix ceeix, Pa lih ka Kha va ri." }
       ]
     }
   ]
- },
-
- {
+},
+{
   "id": 206,
   "title": "SIMIANG YESUX AUX KOK KA MAIX",
   "subtitle": "Jesus My Lord, To Thee I Cry (Take Me As I Am)",
@@ -336,49 +326,47 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Si Miang Ye sux aux kok ka Maix, Phan Maix ang",
-        "teem aux tag yuh heue, Kieh aux hoek dex krax taoh",
-        "Maik liak, Si miang rieb ka aux liak,",
-        "ka aux liak, Si miang rieb ka aux liak, Aux rawg ka",
-        "Khrit pa yum son aux, Si miang rieb ka aux liak."
+      "lines": [
+        { "main": "Si Miang Ye sux aux kok ka Maix, Phan Maix ang" },
+        { "main": "teem aux tag yuh heue, Kieh aux hoek dex krax taoh" },
+        { "main": "Maik liak, Si miang rieb ka aux liak," },
+        { "main": "ka aux liak, Si miang rieb ka aux liak, Aux rawg ka" },
+        { "main": "Khrit pa yum son aux, Si miang rieb ka aux liak." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Kheu kied lud aux, cao teem ang koe, Viang mawh nan",
-        "nham hoik jaux son aux, Caw Maix ti cox aux yuh",
-        "ka mawx, Si miang rieb ka aux liak, Si miang rieb",
-        "ka aux liak, Si miang rieb ka aux liak, Aux rawg ka",
-        "Khrit pa yum son aux, Si miang rieb ka aux liak."
+      "lines": [
+        { "main": "Kheu kied lud aux, cao teem ang koe, Viang mawh nan" },
+        { "main": "nham hoik jaux son aux, Caw Maix ti cox aux yuh" },
+        { "main": "ka mawx, Si miang rieb ka aux liak, Si miang rieb" },
+        { "main": "ka aux liak, Si miang rieb ka aux liak, Aux rawg ka" },
+        { "main": "Khrit pa yum son aux, Si miang rieb ka aux liak." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Son aux, aux ang chix cox tid tix, Sang yuh pa",
-        "mhawm yie dee chix laux, Teem aux ka daux ceu kaux",
-        "Maix ceeix, Si miang rieb ka aux liak,",
-        "ka aux liak, Si miang rieb ka aux liak, Aux rawg ka",
-        "Khrit pa yum son aux, Si miang rieb ka aux liak."
-      ],
-      "timing": "Deeh Rhax"
+      "lines": [
+        { "main": "Son aux, aux ang chix cox tid tix, Sang yuh pa" },
+        { "main": "mhawm yie dee chix laux, Teem aux ka daux ceu kaux" },
+        { "main": "Maix ceeix, Si miang rieb ka aux liak," },
+        { "main": "ka aux liak, Si miang rieb ka aux liak, Aux rawg ka" },
+        { "main": "Khrit pa yum son aux, Si miang rieb ka aux liak." }
+      ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Ye sux eue, aux hoek dex caong Maix, Aux yuh ka",
-        "mawx Maix hoik yaox uik, Cox aux son sang dee mhawm",
-        "aux liak, Si miang rieb ka aux liak,",
-        "ka aux liak, Si miang rieb ka aux liak, Aux rawg ka",
-        "Khrit pa yum son aux, Si miang rieb ka aux liak."
+      "lines": [
+        { "main": "Ye sux eue, aux hoek dex caong Maix, Aux yuh ka" },
+        { "main": "mawx Maix hoik yaox uik, Cox aux son sang dee mhawm" },
+        { "main": "aux liak, Si miang rieb ka aux liak," },
+        { "main": "ka aux liak, Si miang rieb ka aux liak, Aux rawg ka" },
+        { "main": "Khrit pa yum son aux, Si miang rieb ka aux liak." }
       ]
     }
   ]
- },
-
- {
+},
+{
   "id": 207,
   "title": "AUX KAOH KHAING KA DAUX PA FAIK KHIRHAWM",
   "subtitle": "Out Of My Bondage, Sorrow And Night (Jesus I come)",
@@ -387,52 +375,51 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Aux kaoh khaing ka daux pa faik khi rhawm, Ye sux aux",
-        "hoek, Ye sux aux hoek, Kieh aux ot ka daux pa riieng",
-        "Maix Cao, Ye sux aux hoek ka Maix, Luan khaing jhawm",
-        "saux, deeh yaox krax nyawm ot, Luan khaing krax hit,",
-        "pon ti mawh pwi koe, Aux luan khaing phi map",
-        "ot ka daux Maix, Ye sux aux hoek ka Maix."
+      "lines": [
+        { "main": "Aux kaoh khaing ka daux pa faik khi rhawm, Ye sux aux" },
+        { "main": "hoek, Ye sux aux hoek, Kieh aux ot ka daux pa riieng" },
+        { "main": "Maix Cao, Ye sux aux hoek ka Maix, Luan khaing jhawm" },
+        { "main": "saux, deeh yaox krax nyawm ot, Luan khaing krax hit," },
+        { "main": "pon ti mawh pwi koe, Aux luan khaing phi map" },
+        { "main": "ot ka daux Maix, Ye sux aux hoek ka Maix." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Aux kaoh khaing dee kaig tua mai son nai, Ye sux aux",
-        "hoek, Ye sux aux hoek, Aux lo min plak ngai khaox lhak",
-        "Maix heue, Ye sux aux hoek ka Maix, luan khaing hak",
-        "tiex khi rhawm, pon bwan son, Luan khaing bhaung ting",
-        "mai hoek dee yiien yawg, Luan khaing dee teeg rhawm",
-        "gaux rhawm rhax lai, Ye sux aux hoek ka Maix."
+      "lines": [
+        { "main": "Aux kaoh khaing dee kaig tua mai son nai, Ye sux aux" },
+        { "main": "hoek, Ye sux aux hoek, Aux lo min plak ngai khaox lhak" },
+        { "main": "Maix heue, Ye sux aux hoek ka Maix, luan khaing hak" },
+        { "main": "tiex khi rhawm, pon bwan son, Luan khaing bhaung ting" },
+        { "main": "mai hoek dee yiien yawg, Luan khaing dee teeg rhawm" },
+        { "main": "gaux rhawm rhax lai, Ye sux aux hoek ka Maix." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Aux kaoh khaing daux pa ting rhawm ting rhi, Ye sux aux",
-        "hoek, Ye sux aux hoek, Aux laig ka daux a lo Maix",
-        "Cao heue, Ye sux aux hoek ka Maix, Son sang ot",
-        "aux ka daux krax moh Maix, Kaoh khaing dee laux",
-        "rhawm, hoek meung rao ma, Aux tag po rao ma",
-        "awm si kaux heue, Ye sux aux hoek ka Maix."
+      "lines": [
+        { "main": "Aux kaoh khaing daux pa ting rhawm ting rhi, Ye sux aux" },
+        { "main": "hoek, Ye sux aux hoek, Aux laig ka daux a lo Maix" },
+        { "main": "Cao heue, Ye sux aux hoek ka Maix, Son sang ot" },
+        { "main": "aux ka daux krax moh Maix, Kaoh khaing dee laux" },
+        { "main": "rhawm, hoek meung rao ma, Aux tag po rao ma" },
+        { "main": "awm si kaux heue, Ye sux aux hoek ka Maix." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Aux hoik luan khaing si meeik pa lhak tix, Ye sux aux",
-        "hoek, Ye sux aux hoek, Yaox ti ot daux nyiiex pa riieng",
-        "gaux rhawm, Ye sux aux hoek ka Maix, Aux hoik luan",
-        "khaing daux pa laux pa leeing, Aux deeh yaox ti",
-        "ot daux pa riieng Maix, Son pon yaox ka pak",
-        "ngaix Maix leeing ju, Ye sux aux hoek ka Maix."
+      "lines": [
+        { "main": "Aux hoik luan khaing si meeik pa lhak tix, Ye sux aux" },
+        { "main": "hoek, Ye sux aux hoek, Yaox ti ot daux nyiiex pa riieng" },
+        { "main": "gaux rhawm, Ye sux aux hoek ka Maix, Aux hoik luan" },
+        { "main": "khaing daux pa laux pa leeing, Aux deeh yaox ti" },
+        { "main": "ot daux pa riieng Maix, Son pon yaox ka pak" },
+        { "main": "ngaix Maix leeing ju, Ye sux aux hoek ka Maix." }
       ]
     }
   ]
- },
-
- {
+},
+{
   "id": 208,
   "title": "AWM AUX PA HAI PA LAUX TIX KAUX",
   "subtitle": "Amazing Grace",
@@ -441,40 +428,39 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Awm aux pa hai, pa laux, tix kaux, Hoik luan",
-        "kheu buan son Maix, Hoik grai tix bawg, Maix",
-        "sawg yaox aux, Ngai dug yam in chix yaox."
+      "lines": [
+        { "main": "Awm aux pa hai, pa laux, tix kaux, Hoik luan" },
+        { "main": "kheu buan son Maix, Hoik grai tix bawg, Maix" },
+        { "main": "sawg yaox aux, Ngai dug yam in chix yaox." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Bawg pa hoik luan aux yie chix lhat, Yam in",
-        "ang lai chix lhat, Yam yum rhawm aux ka",
-        "Maix Keeing Cao, Aux yaox ka bwan son Maix"
+      "lines": [
+        { "main": "Bawg pa hoik luan aux yie chix lhat, Yam in" },
+        { "main": "ang lai chix lhat, Yam yum rhawm aux ka" },
+        { "main": "Maix Keeing Cao, Aux yaox ka bwan son Maix" }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Ka daux krax lhat krax graung ding dot, Maix hoik",
-        "kieh aux luan khaing, Kheu buan son Maix hoik",
-        "si ngaix hoek, Tok tom hoek ka nyiiex liak."
+      "lines": [
+        { "main": "Ka daux krax lhat krax graung ding dot, Maix hoik" },
+        { "main": "kieh aux luan khaing, Kheu buan son Maix hoik" },
+        { "main": "si ngaix hoek, Tok tom hoek ka nyiiex liak." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Yam hoek ex tan, daux tix rehung num, Pa riieng",
-        "Ye sux jhan riieng, son sang yaog yaw bwan",
-        "son Si yiex, Kawn loe bawg yam tom nie."
+      "lines": [
+        { "main": "Yam hoek ex tan, daux tix rehung num, Pa riieng" },
+        { "main": "Ye sux jhan riieng, son sang yaog yaw bwan" },
+        { "main": "son Si yiex, Kawn loe bawg yam tom nie." }
       ]
     }
   ]
- },
-
- {
+},
+{
   "id": 209,
   "title": "AWM PA MAWH AUX",
   "subtitle": "Just As I Am",
@@ -483,56 +469,55 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Awm pa mawh aux, ang koe tid tix, Mawh kheu hoik",
-        "lih nham Maix son aux, Kheu Maix cao rhawm mai kok",
-        "aux hoek, Aux hoek ka Maix Kawn Yung Si yiex."
+      "lines": [
+        { "main": "Awm pa mawh aux, ang koe tid tix, Mawh kheu hoik" },
+        { "main": "lih nham Maix son aux, Kheu Maix cao rhawm mai kok" },
+        { "main": "aux hoek, Aux hoek ka Maix Kawn Yung Si yiex." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Awm pa mawh aux, ang aux rhawm krox, Aux sang nied",
-        "ti luan khaing phi map, Nham Maix khaing chix si grhah",
-        "phi map, Aux hoek ka Maix Kawn Yung Si yiex."
+      "lines": [
+        { "main": "Awm pa mawh aux, ang aux rhawm krox, Aux sang nied" },
+        { "main": "ti luan khaing phi map, Nham Maix khaing chix si grhah" },
+        { "main": "phi map, Aux hoek ka Maix Kawn Yung Si yiex." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Awm pa mawh aux, keid haoh pa koeng, Aux koe pa",
-        "lhak mai pa khi rhawm, Aux ang koe riang chix pex",
-        "ceu in, Aux hoek ka Maix Kawn Yung Si yiex."
+      "lines": [
+        { "main": "Awm pa mawh aux, keid haoh pa koeng, Aux koe pa" },
+        { "main": "lhak mai pa khi rhawm, Aux ang koe riang chix pex" },
+        { "main": "ceu in, Aux hoek ka Maix Kawn Yung Si yiex." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Awm pa mawh aux, pwi hot, dug ngaix, Pa kieh aux",
-        "moi mai mawh cao mi, Khawm uik aux hoik yaox ka",
-        "daux Maix Aux hoek ka Maix Kawn Yung Si yiex."
+      "lines": [
+        { "main": "Awm pa mawh aux, pwi hot, dug ngaix, Pa kieh aux" },
+        { "main": "moi mai mawh cao mi, Khawm uik aux hoik yaox ka" },
+        { "main": "daux Maix Aux hoek ka Maix Kawn Yung Si yiex." }
       ]
     },
     {
       "verseNo": 5,
-      "lyrics": [
-        "Awm pa mawh aux, Maix rieb ti teei, Maix si grhah",
-        "phi map kieh aux luan, Kheu yum rhawm aux ka gum",
-        "lox Maix, Aux hoek ka Maix Kawn Yung Si yiex."
+      "lines": [
+        { "main": "Awm pa mawh aux, Maix rieb ti teei, Maix si grhah" },
+        { "main": "phi map kieh aux luan, Kheu yum rhawm aux ka gum" },
+        { "main": "lox Maix, Aux hoek ka Maix Kawn Yung Si yiex." }
       ]
     },
     {
       "verseNo": 6,
-      "lyrics": [
-        "Awm pa mawh aux, kheu moh Maix aux, Maix hoik tik",
-        "pa kiex pa raw uik, Yam in aux mawh cie Maix",
-        "Cao Khaing, Aux hoek ka Maix Kawn Yung Si yiex."
+      "lines": [
+        { "main": "Awm pa mawh aux, kheu moh Maix aux, Maix hoik tik" },
+        { "main": "pa kiex pa raw uik, Yam in aux mawh cie Maix" },
+        { "main": "Cao Khaing, Aux hoek ka Maix Kawn Yung Si yiex." }
       ]
     }
   ]
- },
-
- {
+},
+{
   "id": 210,
   "title": "AUX PON MHONG LOX YESUX KOK KA AUX",
   "subtitle": "I Can Hear My Saviour Calling",
@@ -541,40 +526,39 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Aux pon mhong lox Ye sux kok aux, Aux pon mhong",
-        "lox Ye sux kok aux, Aux pon mhong lox Ye sux",
-        "kok aux, Teei khaox lhak mai hawt Aux, hawt Aux heue."
+      "lines": [
+        { "main": "Aux pon mhong lox Ye sux kok aux, Aux pon mhong" },
+        { "main": "lox Ye sux kok aux, Aux pon mhong lox Ye sux" },
+        { "main": "kok aux, Teei khaox lhak mai hawt Aux, hawt Aux heue." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Aux hu ka daux si peem mai Nawh, Aux hu ka",
-        "daux si peem mai Nawh, Aux hu ka daux si peem",
-        "mai Nawh, Aux sang hu mai Nawh ku daux ku dee."
+      "lines": [
+        { "main": "Aux hu ka daux si peem mai Nawh, Aux hu ka" },
+        { "main": "daux si peem mai Nawh, Aux hu ka daux si peem" },
+        { "main": "mai Nawh, Aux sang hu mai Nawh ku daux ku dee." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Daux si ngaix prawng aux hu mai Nawh, Daux si ngaix",
-        "prawng aux hu mai Nawh, Daux si ngaix prawng aux hu",
-        "mai Nawh, Aux sang hu mai Nawh ku daux ku dee."
+      "lines": [
+        { "main": "Daux si ngaix prawng aux hu mai Nawh, Daux si ngaix" },
+        { "main": "prawng aux hu mai Nawh, Daux si ngaix prawng aux hu" },
+        { "main": "mai Nawh, Aux sang hu mai Nawh ku daux ku dee." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Nawh tag tawx buan son ka aux heue, Nawh tag tawx",
-        "bwan son ka aux heue, Nawh tag tawx bwan son ka",
-        "aux heue, Mai hu mai aux ku daux ku dee heue."
+      "lines": [
+        { "main": "Nawh tag tawx buan son ka aux heue, Nawh tag tawx" },
+        { "main": "bwan son ka aux heue, Nawh tag tawx bwan son ka" },
+        { "main": "aux heue, Mai hu mai aux ku daux ku dee heue." }
       ]
     }
   ]
 },
-
- {
+{
   "id": 211,
   "title": "AUX HAWT KHAIX PHICAOX KA DAUX PA FAIK",
   "subtitle": "At Calvary",
@@ -583,53 +567,90 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Aux hawt khaix phi coax ka daux pa faik, Aux hoik",
-        "luad luan tix num hoik tix num, Aux ang lai",
-        "doh keud ka yum Si miang Ye sux tang tix,",
-        "Bwan pa chix cao rhawm hoik koe son aux,",
-        "Nawh ang teei ngawh, tawx bwan son ka aux, Nawh kham tix yum",
-        "son aux piang khaox lhak, Aux pon krax taoh."
+      "lines": [
+        { "main": "Aux hawt khaix phi coax ka daux pa faik, Aux hoik" },
+        { "main": "luad luan tix num hoik tix num, Aux ang lai" },
+        { "main": "doh keud ka yum Si miang Ye sux tang tix," },
+        { "main": "Bwan pa chix cao rhawm hoik koe son aux," },
+        { "main": "Nawh ang teei ngawh, tawx bwan son ka aux, Nawh kham tix yum" },
+        { "main": "son aux piang khaox lhak, Aux pon krax taoh." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Aux kawn klawm phi map phi grham pa ting, Yam deeh",
-        "tawng aux ka gum lox Si yiex, Aux doh keud",
-        "doh sawn ka phi map hoik yuh ti khan kix,",
-        "Bwan pa chix cao rhawm hoik koe son aux,",
-        "Nawh ang teei ngawh, tawx bwan son ka aux, Nawh kham tix yum",
-        "son aux piang khaox lhak, Aux pon krax taoh."
+      "lines": [
+        { "main": "Aux kawn klawm phi map phi grham pa ting, Yam deeh" },
+        { "main": "tawng aux ka gum lox Si yiex, Aux doh keud" },
+        { "main": "doh sawn ka phi map hoik yuh ti khan kix," },
+        { "main": "Bwan pa chix cao rhawm hoik koe son aux," },
+        { "main": "Nawh ang teei ngawh, tawx bwan son ka aux, Nawh kham tix yum" },
+        { "main": "son aux piang khaox lhak, Aux pon krax taoh." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Yam in aux nghiiet ka lox Ye sux heue, Nawh Cao",
-        "yuh Si miang ka piang aux heue, Aux kied gaux",
-        "rhawm kheu hoik pon ti yaog yaw ka Nawh heue,",
-        "Bwan pa chix cao rhawm hoik koe son aux,",
-        "Nawh ang teei ngawh, tawx bwan son ka aux, Nawh kham tix yum",
-        "son aux piang khaox lhak, Aux pon krax taoh."
-      ],
-      "timing": "Deeh Rhax"
+      "lines": [
+        { "main": "Yam in aux nghiiet ka lox Ye sux heue, Nawh Cao" },
+        { "main": "yuh Si miang ka piang aux heue, Aux kied gaux" },
+        { "main": "rhawm kheu hoik pon ti yaog yaw ka Nawh heue," },
+        { "main": "Bwan pa chix cao rhawm hoik koe son aux," },
+        { "main": "Nawh ang teei ngawh, tawx bwan son ka aux, Nawh kham tix yum" },
+        { "main": "son aux piang khaox lhak, Aux pon krax taoh." }
+      ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Mawh kheu krax moh Si yiex kied ting lhaong, Hoik cox",
-        "dee sang pon aux ju leeing ju, Aux yaog yaw",
-        "ka Si miang kheu hoek Nawh son pwi hak tiex,",
-        "Bwan pa chix cao rhawm hoik koe son aux,",
-        "Nawh ang teei ngawh, tawx bwan son ka aux, Nawh kham tix yum",
-        "son aux piang khaox lhak, Aux pon krax taoh."
+      "lines": [
+        { "main": "Mawh kheu krax moh Si yiex kied ting lhaong, Hoik cox" },
+        { "main": "dee sang pon aux ju leeing ju, Aux yaog yaw" },
+        { "main": "ka Si miang kheu hoek Nawh son pwi hak tiex," },
+        { "main": "Bwan pa chix cao rhawm hoik koe son aux," },
+        { "main": "Nawh ang teei ngawh, tawx bwan son ka aux, Nawh kham tix yum" },
+        { "main": "son aux piang khaox lhak, Aux pon krax taoh." }
       ]
     }
   ]
- },
-
- {
+},
+{
+  "id": 212,
+  "title": "PAW LAI BAOX YUH PHIMAP AWAWX",
+  "subtitle": "Sin No More",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Paw lai baox yuh phi map awawx, Ye sux hoik taoh" },
+        { "main": "ka maix heue, Hoik luan khaing si brawm phi coax," },
+        { "main": "Khrit ah, \"Paw baox yuh phi map,\"" },
+        { "main": "map awawx, Khrit Si miang hoik taoh ka maix, Kieh pwi mhong lox" },
+        { "main": "bwan gaux rhawm, Khrit hik pluat ploi phi map maix." }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Cao liang yung ot dex maix heue, Ot mhawm, paw lai" },
+        { "main": "yuh phi map, Yawm maix khaing jhawk pa taong pwi," },
+        { "main": "Paw lai baox yuh phi map awawx, Paw lai baox yuh phi" },
+        { "main": "map awawx, Khrit Si miang hoik taoh ka maix, Kieh pwi mhong lox" },
+        { "main": "bwan gaux rhawm, Khrit hik pluat ploi phi map maix." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Khrit hoik si grhah phi map maix, Nawh hoik taoh maix" },
+        { "main": "khaing krax yum, Doh keud kham geu Nawh son maix," },
+        { "main": "Nghiiet lox Khrit, paw yuh phi map," },
+        { "main": "map awawx, Khrit Si miang hoik taoh ka maix, Kieh pwi mhong lox" },
+        { "main": "bwan gaux rhawm, Khrit hik pluat ploi phi map maix." }
+      ]
+    }
+  ]
+},
+{
   "id": 213,
   "title": "MAIX HOIK MHONG LOX KHAI YESUX AUX LIE?",
   "subtitle": "Did You Hear What Jesus Said To Me?",
@@ -638,133 +659,198 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Maix hoik mhong lox krai Ye sux aux lie? Hoik",
-        "teei phi map hu khawm uik heue, Kheu hoik poi phi",
-        "map maix pon luan heue, Hoik teei phi map hu uik,",
-        "Hoik teei phi map hu khawm uik heue, Hoik teei phi map",
-        "hu khawm uik heue, Hoik teei phi map hu khawm uik heue,",
-        "Hoik teei phi map hu khawm uik heue,"
+      "lines": [
+        { "main": "Maix hoik mhong lox krai Ye sux aux lie? Hoik" },
+        { "main": "teei phi map hu khawm uik heue, Kheu hoik poi phi" },
+        { "main": "map maix pon luan heue, Hoik teei phi map hu uik," },
+        { "main": "Hoik teei phi map hu khawm uik heue, Hoik teei phi map" },
+        { "main": "hu khawm uik heue, Hoik teei phi map hu khawm uik heue," },
+        { "main": "Hoik teei phi map hu khawm uik." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "O bwan pa ting mai khaw ti daox eue, Hoik",
-        "teei phi map hu khawm uik heue, Phi map pa raoh",
-        "hoik paing awm hauk yung, Hoik teei phi map hu uik,",
-        "Hoik teei phi map hu khawm uik heue, Hoik teei phi map",
-        "hu khawm uik heue, Hoik teei phi map hu khawm uik heue,",
-        "Hoik teei phi map hu khawm uik heue,"
+      "lines": [
+        { "main": "O bwan pa ting mai khaw ti daox eue, Hoik" },
+        { "main": "teei phi map hu khawm uik heue, Phi map pa raoh" },
+        { "main": "hoik paing awm hauk yung, Hoik teei phi map hu uik," },
+        { "main": "Hoik teei phi map hu khawm uik heue, Hoik teei phi map" },
+        { "main": "hu khawm uik heue, Hoik teei phi map hu khawm uik heue," },
+        { "main": "Hoik teei phi map hu khawm uik." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Rawm klawng pa cao rhawm lih yam in heue, Hoik",
-        "teei phi map hu khawm uik heue, Phi map aux raoh",
-        "kawx, paing awm rawm rha, Hoik teei phi map hu uik,",
-        "Hoik teei phi map hu khawm uik heue, Hoik teei phi map",
-        "hu khawm uik heue, Hoik teei phi map hu khawm uik heue,",
-        "Hoik teei phi map hu khawm uik heue,"
-      ],
-      "timing": "Deeh Rhax"
+      "lines": [
+        { "main": "Rawm klawng pa cao rhawm lih yam in heue, Hoik" },
+        { "main": "teei phi map hu khawm uik heue, Phi map aux raoh" },
+        { "main": "kawx, paing awm rawm rha, Hoik teei phi map hu uik," },
+        { "main": "Hoik teei phi map hu khawm uik heue, Hoik teei phi map" },
+        { "main": "hu khawm uik heue, Hoik teei phi map hu khawm uik heue," },
+        { "main": "Hoik teei phi map hu khawm uik." }
+      ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Aux hoik laig daux rawm ceu pa raoh an, Hoik",
-        "teei phi map hu khawm uik heue, Kheu yum rhawm aux,",
-        "aux si ngax yam in, Hoik teei phi map hu uik,",
-        "Hoik teei phi map hu khawm uik heue, Hoik teei phi map",
-        "hu khawm uik heue, Hoik teei phi map hu khawm uik heue,",
-        "Hoik teei phi map hu khawm uik heue,"
+      "lines": [
+        { "main": "Aux hoik laig daux rawm ceu pa raoh an, Hoik" },
+        { "main": "teei phi map hu khawm uik heue, Kheu yum rhawm aux," },
+        { "main": "aux si ngax yam in, Hoik teei phi map hu uik," },
+        { "main": "Hoik teei phi map hu khawm uik heue, Hoik teei phi map" },
+        { "main": "hu khawm uik heue, Hoik teei phi map hu khawm uik heue," },
+        { "main": "Hoik teei phi map hu khawm uik." }
       ]
     },
     {
       "verseNo": 5,
-      "lyrics": [
-        "Nham kieh si ngax hoik sig rah ju aux, Hoik",
-        "teei phi map hu khawm uik heue, Nawh pai aux mai",
-        "kieh jhawm saux grai kah, Hoik teei phi map hu uik,",
-        "Hoik teei phi map hu khawm uik heue, Hoik teei phi map",
-        "hu khawm uik heue, Hoik teei phi map hu khawm uik heue,",
-        "Hoik teei phi map hu khawm uik heue,"
+      "lines": [
+        { "main": "Nham kieh si ngax hoik sig rah ju aux, Hoik" },
+        { "main": "teei phi map hu khawm uik heue, Nawh pai aux mai" },
+        { "main": "kieh jhawm saux grai kah, Hoik teei phi map hu uik," },
+        { "main": "Hoik teei phi map hu khawm uik heue, Hoik teei phi map" },
+        { "main": "hu khawm uik heue, Hoik teei phi map hu khawm uik heue," },
+        { "main": "Hoik teei phi map hu khawm uik." }
       ]
     },
     {
       "verseNo": 6,
-      "lyrics": [
-        "Yam ex khrawm paox ka praix rao ma long, Hoik",
-        "teei phi map hu khawm uik heue, Ex sang rhax grawng",
-        "krax moh mai pa rah, Hoik teei phi map hu uik,",
-        "Hoik teei phi map hu khawm uik heue, Hoik teei phi map",
-        "hu khawm uik heue, Hoik teei phi map hu khawm uik heue,",
-        "Hoik teei phi map hu khawm uik heue,"
+      "lines": [
+        { "main": "Yam ex khrawm paox ka praix rao ma long, Hoik" },
+        { "main": "teei phi map hu khawm uik heue, Ex sang rhax grawng" },
+        { "main": "krax moh mai pa rah, Hoik teei phi map hu uik," },
+        { "main": "Hoik teei phi map hu khawm uik heue, Hoik teei phi map" },
+        { "main": "hu khawm uik heue, Hoik teei phi map hu khawm uik heue," },
+        { "main": "Hoik teei phi map hu khawm uik." }
       ]
     }
   ]
- },
-
- {
+},
+  {
   "id": 214,
   "title": "AUX SIMIE YESUX OT MAI AUX",
   "subtitle": "I Would Have the Saviour with Me",
-  "key": null,
-  "meter": null,
-  "verses": [
-    {
-      "verseNo": 1,
-      "lyrics": [
-        "Aux si mie Ye sux ot mai aux, Kheu aux",
-        "ring hu nong nong heue, aux si mie kieh Nawh",
-        "ot dex aux, Mai kawm aux ka taix tix heue.",
-        "Phan yuh nan, ju aux ang lhat,",
-        "Nawh thong hu, mawx ang ah,",
-        "Aux tag hu, ang nye ang nyux tix,",
-        "Mai hawt hu khaix Nawh Cao heue."
-      ]
-    },
-    {
-      "verseNo": 2,
-      "lyrics": [
-        "Aux si mie Ye sux ot mai aux, Kheu iak",
-        "krax yum rhawm aux heue, Nawh chix krai lox nyawm",
-        "rhawm ka aux, Pa tang kaux ang chix krai heue.",
-        "Phan yuh nan, ju aux ang lhat, aux ang lhat,",
-        "Nawh thong hu, dee mawx ang ah, mawx ang ah,",
-        "Aux tag hu, ang nye ang nyux tix,",
-        "Mai hawt hu khaix Nawh Cao heue."
-      ]
-    },
-    {
-      "verseNo": 3,
-      "lyrics": [
-        "Aux si mie Ye sux ot mai aux, Yam kawm",
-        "im ju aux tin heue, Viang yaox krax pa nyawm",
-        "rhawm rhi kawx, Mai khawm yam pa khi rhawm heue.",
-        "Phan yuh nan, ju aux ang lhat,",
-        "Nawh thong hu, mawx ang ah,",
-        "Aux tag hu, ang nye ang nyux tix,",
-        "Mai hawt hu khaix Nawh Cao heue."
-      ],
-      "timing": "Deeh Rhax"
-    },
-    {
-      "verseNo": 4,
-      "lyrics": [
-        "Aux si mie Ye sux ot mai aux, Mai kieh",
-        "ngai Nawh jhi krax aux, Tom aux hoek ka rawm",
-        "Yaw dan an, Mai tiang hu ka plak an heue.",
-        "Phan yuh nan, ju aux ang lhat,",
-        "Nawh thong hu, mawx ang ah,",
-        "Aux tag hu, ang nye ang nyux tix,",
-        "Mai hawt hu khaix Nawh Cao heue."
-      ]
-    }
-  ]
+  "key": "C Major",
+  "meter": "6.6.6",
+    "verses": [
+      {
+        "verseNo": 1,
+        "lines": [
+          {
+            "main" : "Aux si mie Ye sux ot mai aux, Kheu aux"
+          },
+          {
+            "main" : "ring hu nong nong heue, aux si mie kieh Nawh"
+          },
+          {
+            "main" : "ot dex aux, Mai kawm aux ka taix tix heue."
+          },
+          {
+            "main" : "Phan yuh nan, ju aux ang lhat,",
+            "harmony" : "Phan yuh nan, ju aux ang lhat, aux ang lhat,"
+          },
+          {
+            "main" : "Nawh thong hu, mawx ang ah,",
+            "harmony" : "Nawh thong hu, dee mawx ang ah, mawx ang ah,"
+          },
+          {
+            "main" : "Aux tag hu, ang nye ang nyux tix,",
+            "harmony" : "Aux tag hu, ang nye ang nyux tix,"
+          },
+          {
+            "main" : "Mai hawt hu khaix Nawh Cao heue."
+          }
+        ]
+      },
+      {
+        "verseNo": 2,
+        "lines": [
+          {
+            "main" : "Aux si mie Ye sux ot mai aux, Kheu iak"
+          },
+          {
+            "main" : "krax yum rhawm aux heue, Nawh chix krai lox nyawm"
+          },
+          {
+            "main" : "rhawm ka aux, Pa tang kaux ang chix krai heue."
+          },
+          {
+            "main" : "Phan yuh nan, ju aux ang lhat,",
+            "harmony" : "Phan yuh nan, ju aux ang lhat, aux ang lhat,"
+          },
+          {
+            "main" : "Nawh thong hu, mawx ang ah,",
+            "harmony" : "Nawh thong hu, dee mawx ang ah, mawx ang ah,"
+          },
+          {
+            "main" : "Aux tag hu, ang nye ang nyux tix,",
+            "harmony" : "Aux tag hu, ang nye ang nyux tix,"
+          },
+          {
+            "main" : "Mai hawt hu khaix Nawh Cao heue."
+          }
+        ]
+      },
+      {
+        "verseNo": 3,
+        "lines": [
+          {
+            "main" : "Aux si mie Ye sux ot mai aux, Yam kawm"
+          },
+          {
+            "main" : "im ju aux tin heue, Viang yaox krax pa nyawm"
+          },
+          {
+            "main" : "rhawm rhi kawx, Mai khawm yam pa khi rhawm heue."
+          },
+          {
+            "main" : "Phan yuh nan, ju aux ang lhat,",
+            "harmony" : "Phan yuh nan, ju aux ang lhat, aux ang lhat,"
+          },
+          {
+            "main" : "Nawh thong hu, mawx ang ah,",
+            "harmony" : "Nawh thong hu, dee mawx ang ah, mawx ang ah,"
+          },
+          {
+            "main" : "Aux tag hu, ang nye ang nyux tix,",
+            "harmony" : "Aux tag hu, ang nye ang nyux tix,"
+          },
+          {
+            "main" : "Mai hawt hu khaix Nawh Cao heue."
+          }
+        ]
+      },
+      {
+        "verseNo": 4,
+        "lines": [
+          {
+            "main" : "Aux si mie Ye sux ot mai aux, Mai kieh"
+          },
+          {
+            "main" : "ngai Nawh jhi krax aux, Tom aux hoek ka rawm"
+          },
+          {
+            "main" : "Yaw dan an, Mai tiang hu ka plak an heue."
+          },
+          {
+            "main" : "Phan yuh nan, ju aux ang lhat,",
+            "harmony" : "Phan yuh nan, ju aux ang lhat, aux ang lhat,"
+          },
+          {
+            "main" : "Nawh thong hu, mawx ang ah,",
+            "harmony" : "Nawh thong hu, dee mawx ang ah, mawx ang ah,"
+          },
+          {
+            "main" : "Aux tag hu, ang nye ang nyux tix,",
+            "harmony" : "Aux tag hu, ang nye ang nyux tix,"
+          },
+          {
+            "main" : "Mai hawt hu khaix Nawh Cao heue."
+          }
+        ]
+      }
+      
+    ]
  },
-
  {
   "id": 215,
   "title": "O BAWG BLAH KOE VEEI CEU PA FAIK",
@@ -774,45 +860,43 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "O bawg blah koe veei ceu pa faik, Mai krax lawg aux",
-        "nu ti hu heue, Mai ceu pa khi rhawm khi rhi",
-        "hoek, Awm hoek bhaung ting piang ju aux heue,",
-        "O kieh aux ot dex ka Rang ting heue, (Rang ting heue)",
-        "Hu ka Rang ting pa lheu lhaong khaing aux, (Lhaong khaing aux)",
-        "O kieh aux ot dex ka Rang ting heue, (Rang ting heue)",
-        "Hu ka Rang ting pa lheu lhaong khaing aux."
+      "lines": [
+        { "main": "O bawg blah koe veei ceu pa faik, Mai krax lawg aux" },
+        { "main": "nu ti hu heue, Mai ceu pa khi rhawm khi rhi" },
+        { "main": "hoek, Awm hoek bhaung ting piang ju aux heue," },
+        { "main": "O kieh aux ot dex ka Rang ting heue, (Rang ting heue)" },
+        { "main": "Hu ka Rang ting pa lheu lhaong khaing aux, (Lhaong khaing aux)" },
+        { "main": "O kieh aux ot dex ka Rang ting heue, (Rang ting heue)" },
+        { "main": "Hu ka Rang ting pa lheu lhaong khaing aux." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "O bawg blah awm lang si ngaix heue, Mai bawg blah awm",
-        "pa cien caong tix, Baox hu daux krax yam im ju",
-        "heue, Veei Rang ting koe bwan ka mei ding,",
-        "O kieh aux ot dex ka Rang ting heue, (Rang ting heue)",
-        "Hu ka Rang ting pa lheu lhaong khaing aux, (Lhaong khaing aux)",
-        "O kieh aux ot dex ka Rang ting heue, (Rang ting heue)",
-        "Hu ka Rang ting pa lheu lhaong khaing aux."
+      "lines": [
+        { "main": "O bawg blah awm lang si ngaix heue, Mai bawg blah awm" },
+        { "main": "pa cien caong tix, Baox hu daux krax yam im ju" },
+        { "main": "heue, Veei Rang ting koe bwan ka mei ding," },
+        { "main": "O kieh aux ot dex ka Rang ting heue, (Rang ting heue)" },
+        { "main": "Hu ka Rang ting pa lheu lhaong khaing aux, (Lhaong khaing aux)" },
+        { "main": "O kieh aux ot dex ka Rang ting heue, (Rang ting heue)" },
+        { "main": "Hu ka Rang ting pa lheu lhaong khaing aux." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "O kieh aux ot dex ka Rang ting, Yam ting bwan yam",
-        "khi rhawm ang ah, Yam hu krax haok blaong jhun gawng",
-        "ting, Mai yam pon hu daux ngawt ang ah,",
-        "O kieh aux ot dex ka Rang ting heue, (Rang ting heue)",
-        "Hu ka Rang ting pa lheu lhaong khaing aux, (Lhaong khaing aux)",
-        "O kieh aux ot dex ka Rang ting heue, (Rang ting heue)",
-        "Hu ka Rang ting pa lheu lhaong khaing aux."
-      ],
-      "timing": "Deeh Rhax"
+      "lines": [
+        { "main": "O kieh aux ot dex ka Rang ting, Yam ting bwan yam" },
+        { "main": "khi rhawm ang ah, Yam hu krax haok blaong jhun gawng" },
+        { "main": "ting, Mai yam pon hu daux ngawt ang ah," },
+        { "main": "O kieh aux ot dex ka Rang ting heue, (Rang ting heue)" },
+        { "main": "Hu ka Rang ting pa lheu lhaong khaing aux, (Lhaong khaing aux)" },
+        { "main": "O kieh aux ot dex ka Rang ting heue, (Rang ting heue)" },
+        { "main": "Hu ka Rang ting pa lheu lhaong khaing aux." }
+      ]
     }
   ]
- },
-
- {
+},
+{
   "id": 216,
   "title": "KHEU BWANSON MAIX CAO TAOH AUX EUE",
   "subtitle": "For Thy Goodness Saviour (More and More)",
@@ -821,53 +905,67 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Kheu bwan son Maix, Cao Taoh aux eue, Aux sang yaog Maix",
-        "jheeng jheeng heue, Khwan Si ngax eue, gau ka aux ceeix,",
-        "Son sang moh Maix lheu in heue,",
-        "Lheu khaing in, Aux sang moh Maix Cao Taoh lheu khaing",
-        "in, Lheu khaing in, Lheu khaing in,",
-        "Aux sang moh Maix Cao Taoh lheu khaing Lheu khaing in."
+      "lines": [
+        { "main": "Kheu bwan son Maix, Cao Taoh aux eue, Aux sang yaog Maix" },
+        { "main": "jheeng jheeng heue, Khwan Si ngax eue, gau ka aux ceeix," },
+        { "main": "Son sang moh Maix lheu in heue," },
+        { "main": "Lheu khaing in, Aux sang moh Maix Cao Taoh lheu khaing", 
+          "harmony" : "Lheu khaing in,"
+        },
+        { "main": "in, Lheu khaing in, Lheu khaing in,",
+          "harmony" : "Lheu khaing in, Lheu khaing in,"
+        },
+        { "main": "Aux sang moh Maix Cao Taoh lheu khaing Lheu khaing in." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Kheu bwan son pa koe vung viang aux, Aux yaox pa cao",
-        "rhawm Maix heue, Kheu hoit priex Maix ka aux mhawm mhawm,",
-        "Aux sang moh Maix lheu in heue, Lheu khaing in",
-        "Lheu khaing in,",
-        "Lheu khaing in, Lheu khaing in,",
-        "Aux sang moh Maix Cao Taoh lheu khaing Lheu khaing in."
-      ],
-      "timing": "Deeh Rhax"
+      "lines": [
+        { "main": "Kheu bwan son pa koe vung viang aux, Aux yaox pa cao" },
+        { "main": "rhawm Maix heue, Kheu hoit priex Maix ka aux mhawm mhawm," },
+        { "main": "Aux sang moh Maix lheu in heue, Lheu khaing in" },
+        { "main": "Lheu khaing in, Aux sang moh Maix Cao Taoh lheu khaing", 
+          "harmony" : "Lheu khaing in,"
+        },
+        { "main": "in, Lheu khaing in, Lheu khaing in,",
+          "harmony" : "Lheu khaing in, Lheu khaing in,"
+        },
+        { "main": "Aux sang moh Maix Cao Taoh lheu khaing Lheu khaing in." }
+      ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Ka daux bhaung ting mai dee riex rawm, Maix hoit tok aux",
-        "hoek mhawm heue, Kheu Maix hoit tok aux hoek mhawm mhawm,",
-        "Aux sang moh Maix lheu in heue, Lheu khaing in,",
-        "Lheu khaing in,",
-        "Lheu khaing in, Lheu khaing in,",
-        "Aux sang moh Maix Cao Taoh lheu khaing Lheu khaing in."
+      "lines": [
+        { "main": "Ka daux bhaung ting mai dee riex rawm, Maix hoit tok aux" },
+        { "main": "hoek mhawm heue, Kheu Maix hoit tok aux hoek mhawm mhawm," },
+        { "main": "Aux sang moh Maix lheu in heue, Lheu khaing in," },
+        { "main": "Lheu khaing in, Aux sang moh Maix Cao Taoh lheu khaing", 
+          "harmony" : "Lheu khaing in,"
+        },
+        { "main": "in, Lheu khaing in, Lheu khaing in,",
+          "harmony" : "Lheu khaing in, Lheu khaing in,"
+        },
+        { "main": "Aux sang moh Maix Cao Taoh lheu khaing Lheu khaing in." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Tom hoek aux ka si dauh krax tix, Tom hoek caong raok",
-        "rao ma heue, In mawh pa aux nied ti rawg bwan,",
-        "Keih aux moh Maix lheu in heue,",
-        "Lheu khaing in,",
-        "Lheu khaing in, Lheu khaing in,",
-        "Aux sang moh Maix Cao Taoh lheu khaing Lheu khaing in."
+      "lines": [
+        { "main": "Tom hoek aux ka si dauh krax tix, Tom hoek caong raok" },
+        { "main": "rao ma heue, In mawh pa aux nied ti rawg bwan," },
+        { "main": "Keih aux moh Maix lheu in heue," },
+        { "main": "Lheu khaing in, Aux sang moh Maix Cao Taoh lheu khaing", 
+          "harmony" : "Lheu khaing in,"
+        },
+        { "main": "in, Lheu khaing in, Lheu khaing in,",
+          "harmony" : "Lheu khaing in, Lheu khaing in,"
+        },
+        { "main": "Aux sang moh Maix Cao Taoh lheu khaing Lheu khaing in." }
       ]
     }
   ]
- },
-
- {
+},
+{
   "id": 217,
   "title": "AUX SIMIE TAWNG YESUX LHEU IN",
   "subtitle": "More About Jesus",
@@ -876,49 +974,49 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Aux si mie tawng Ye sux lheu in, Mai jhi pwi yaox",
-        "bwan Nawh lheu in, Aux sang yaox pa taoh Nawh lheu in,",
-        "Khawm krax moh Nawh yum son aux in.",
-        "Lheu in, Grawng grawng Ye sux lheu in, Aux sang yaox pa taoh",
-        "Nawh lheu in, Khawm krax moh Nawh yum son aux in."
+      "lines": [
+        { "main": "Au si meh tawng Ye sux lheu in, Mai jhi pwi yaox" },
+        { "main": "bwan Nawh lheu in, Aux sang yaox pa taoh Nawh lheu in," },
+        { "main": "Khawm krax moh Nawh yum son aux in." },
+        { "main": "Lheu in, Grawng grawng Ye sux lheu in, Aux sang yaox pa taoh" },
+        { "main": "Nawh lheu in, Khawm krax moh Nawh yum son aux in." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Keih aux gau grawng Ye sux lheu in, Tawng a lo si",
-        "ngax Nawh lheu in, Khwan Si yiex yuh Cao gau aux ceeix,",
-        "Mai jhi aux yaox cie Ye sux heue. Grawng grawng Ye sux",
-        "Lheu in, Grawng grawng Ye sux lheu in, Aux sang yaox pa taoh",
-        "Nawh lheu in, Khawm krax moh Nawh yum son aux in."
+      "lines": [
+        { "main": "Keih aux gau grawng Ye sux lheu in, Tawng a lo si" },
+        { "main": "ngax Nawh lheu in, Khwan Si yiex yuh Cao gau aux ceeix," },
+        { "main": "Mai jhi aux yaox cie Ye sux heue." },
+        { "main": "Grawng grawng Ye sux" },
+        { "main": "Lheu in, Grawng grawng Ye sux lheu in, Aux sang yaox pa taoh" },
+        { "main": "Nawh lheu in, Khawm krax moh Nawh yum son aux in." }
       ],
       "timing": "Deeh Rhax"
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Grawng Ye sux lheu in daux lai Nawh, Aux sang yuh paox",
-        "mai Si miang aux, Keih mhong lox Nawh daux lox ku grawng,",
-        "Kieh lox si jax mawh cie aux khawm.",
-        "Lheu in, Grawng grawng Ye sux lheu in, Aux sang yaox pa taoh",
-        "Nawh lheu in, Khawm krax moh Nawh yum son aux in."
+      "lines": [
+        { "main": "Grawng Ye sux lheu in daux lai Nawh, Aux sang yuh paox" },
+        { "main": "mai Si miang aux, Keih mhong lox Nawh daux lox ku grawng," },
+        { "main": "Kieh lox si jax mawh cie aux khawm." },
+        { "main": "Lheu in, Grawng grawng Ye sux lheu in, Aux sang yaox pa taoh" },
+        { "main": "Nawh lheu in, Khawm krax moh Nawh yum son aux in." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Grawng Ye sux lheu iin piang dang ngeung, Mai bwan cie Nawh",
-        "piang rao ma long, Grawng grawng pa ting praix Nawh lheu in,",
-        "Mai grawng cao Nhim pa sang hoek tin.",
-        "Lheu in, Grawng grawng Ye sux lheu in, Aux sang yaox pa taoh",
-        "Nawh lheu in, Khawm krax moh Nawh yum son aux in."
+      "lines": [
+        { "main": "Grawng Ye sux lheu iin piang dang ngeung, Mai bwan cie Nawh" },
+        { "main": "piang rao ma long, Grawng grawng pa ting praix Nawh lheu in," },
+        { "main": "Mai grawng cao Nhim pa sang hoek tin." },
+        { "main": "Lheu in, Grawng grawng Ye sux lheu in, Aux sang yaox pa taoh" },
+        { "main": "Nawh lheu in, Khawm krax moh Nawh yum son aux in." }
       ]
     }
   ]
- },
-
- {
+},
+{
   "id": 218,
   "title": "HU YAM TOH KOEK PA RIIENG",
   "subtitle": "Walking in the Sunshine",
@@ -927,45 +1025,55 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Hu yam toh koek pa riieng mai jiet mhawm grang kah,",
-        "Yam pon ngawp ang ah heue, yam pon sawm ang ah,",
-        "Tix ngaix hoit tix ngaix ca nied hu si voe ha,",
-        "Hawt Ye sux tom si dauh krax, Hawt heue,",
-        "Ex tag sang hawt Ye sux, Hawt heue,",
-        "Hawt ku si ngaix heue, Hu kah, Nawh thong dee mawh",
-        "Ang ah, Extag hawt Ye sux tom si dauh krax."
+      "lines": [
+        { "main": "Hu yam toh koek pa riieng mai jiet mhawm grang kah," },
+        { "main": "Yam pon ngawp ang ah heue, yam pon sawm ang ah," },
+        { "main": "Tix ngaix hoit tix ngaix ca nied hu si voe ha," },
+        { "main": "Hawt Ye sux tom si dauh krax, Hawt heue," },
+        { "main": "Ex tag sang hawt Ye sux, Hawt heue,",
+          "harmony" : "Ex tag sang hawt Ye sux, Hawt heue, Hawt heue,"
+        },
+        { "main": "Hawt ku si ngaix heue, Hu kah, Nawh thong dee mawh",
+          "harmony" : "Hu kah, Hu kah,"
+        },
+        { "main": "Ang ah, Extag hawt Ye sux tom si dauh krax." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Dee kied riieng koek ang ah, yam faik praix ang ah,",
-        "Daux yam raux ang ah heue, daux yam rung ang ah,",
-        "Nghiiet lox Cao Taoh kok heue, nied ti nghiiet Nawh ha,",
-        "Hawt Ye sux tom si dauh krax, Hawt heue, Hawt heue,",
-        "Ex tag sang hawt Ye sux, Hawt heue, Hawt heue,",
-        "Hu kah, Hu kah,",
-        "Ang ah, Extag hawt Ye sux tom si dauh krax."
+      "lines": [
+        { "main": "Dee kied riieng koek ang ah, yam faik praix ang ah," },
+        { "main": "Daux yam raux ang ah heue, daux yam rung ang ah," },
+        { "main": "Nghiiet lox Cao Taoh kok heue, nied ti nghiiet Nawh ha," },
+        { "main": "Hawt Ye sux tom si dauh krax, Hawt heue, Hawt heue," },
+        { "main": "Ex tag sang hawt Ye sux, Hawt heue,",
+          "harmony" : "Ex tag sang hawt Ye sux, Hawt heue, Hawt heue,"
+        },
+        { "main": "Hawt ku si ngaix heue, Hu kah, Nawh thong dee mawh",
+          "harmony" : "Hu kah, Hu kah,"
+        },
+        { "main": "Ang ah, Extag hawt Ye sux tom si dauh krax." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Ka daux koek pa awm khri, ka daux veei ang ah,",
-        "Yam phlu bhaung ting ang ah, yam hooit yiien ang ah,",
-        "Een rhawm ka daux bwan Nawh, tom si ngaix si dauh,",
-        "Hawt Ye sux tom si dauh krax,",
-        "Ex tag sang hawt Ye sux, Hawt heue,",
-        "Hu kah, Hu kah,",
-        "Ang ah, Extag hawt Ye sux tom si dauh krax."
-      ],
-      "timing": "Deeh Rhax"
+      "lines": [
+        { "main": "Ka daux koek pa awm khri, ka daux veei ang ah," },
+        { "main": "Yam phlu bhaung ting ang ah, yam hooit yiien ang ah," },
+        { "main": "Een rhawm ka daux bwan Nawh, tom si ngaix si dauh," },
+        { "main": "Hawt Ye sux tom si dauh krax," },
+        { "main": "Ex tag sang hawt Ye sux, Hawt heue,",
+          "harmony" : "Ex tag sang hawt Ye sux, Hawt heue, Hawt heue,"
+        },
+        { "main": "Hawt ku si ngaix heue, Hu kah, Nawh thong dee mawh",
+          "harmony" : "Hu kah, Hu kah,"
+        },
+        { "main": "Ang ah, Extag hawt Ye sux tom si dauh krax." }
+      ]
     }
   ]
- },
-
- {
+},
+{
   "id": 219,
   "title": "YAM EX HU SIMIANG",
   "subtitle": "When We Walk with the Lord (Trust and obey)",
@@ -974,75 +1082,73 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Yam ex hu mai Si miang, Daux pa riieng gum lox",
-        "Nawh, Nawh jhan riieng piang krax hu ex mie ding,",
-        "Yam ex yuh a lo Nawh, Nawh kawn ca ot mai",
-        "ex, Mai tau can kix pa cu mai nghiiet heue.",
-        "Cu mai nghiiet heue, Kheu krax tang nyaing ang koe, Son sang",
-        "gaux rhawm daux Ye sux, Lheu khaing pa cu nghiiet heue."
+      "lines": [
+        { "main": "Yam ex hu mai Si miang, Daux pa riieng gum lox" },
+        { "main": "Nawh, Nawh jhan riieng piang krax hu ex mie ding," },
+        { "main": "Yam ex yuh a lo Nawh, Nawh kawn ca ot mai" },
+        { "main": "ex, Mai tau can kix pa cu mai nghiiet heue." },
+        { "main": "Cu mai nghiiet heue, Kheu krax tang nyaing ang koe, Son sang" },
+        { "main": "gaux rhawm daux Ye sux, Lheu khaing pa cu nghiiet heue." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Veei ang lai chix hoek heue, Pai awm ang lai chix",
-        "koe, Pa ang Nawh nied ti khran grheu hu heue,",
-        "Pa ang yum rhawm pa lhat, Pa ngia mai lih rawm",
-        "ngaix, Ang po not yam ex cu mai nghiiet heue.",
-        "Cu mai nghiiet heue, Kheu krax tang nyaing ang koe, Son sang",
-        "gaux rhawm daux Ye sux, Lheu khaing pa cu nghiiet heue."
+      "lines": [
+        { "main": "Veei ang lai chix hoek heue, Pai awm ang lai chix" },
+        { "main": "koe, Pa ang Nawh nied ti khran grheu hu heue," },
+        { "main": "Pa ang yum rhawm pa lhat, Pa ngia mai lih rawm" },
+        { "main": "ngaix, Ang po not yam ex cu mai nghiiet heue." },
+        { "main": "Cu mai nghiiet heue, Kheu krax tang nyaing ang koe, Son sang" },
+        { "main": "gaux rhawm daux Ye sux, Lheu khaing pa cu nghiiet heue." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Kraung cien can pa klawm ex, Pa khi rhawmpa geu",
-        "ex, Nawh tawx ngawh son pa nyhap ex uik heue,",
-        "Pa som nai ang lai koe, Pa kha rhawm ang lai",
-        "koe, Pa ang ting bwan phan cu mai nghiiet heue.",
-        "Cu mai nghiiet heue, Kheu krax tang nyaing ang koe, Son sang",
-        "gaux rhawm daux Ye sux, Lheu khaing pa cu nghiiet heue."
+      "lines": [
+        { "main": "Kraung cien can pa klawm ex, Pa khi rhawmpa geu" },
+        { "main": "ex, Nawh tawx ngawh son pa nyhap ex uik heue," },
+        { "main": "Pa som nai ang lai koe, Pa kha rhawm ang lai" },
+        { "main": "koe, Pa ang ting bwan phan cu mai nghiiet heue." },
+        { "main": "Cu mai nghiiet heue, Kheu krax tang nyaing ang koe, Son sang" },
+        { "main": "gaux rhawm daux Ye sux, Lheu khaing pa cu nghiiet heue." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Ex ang lai pon tawng kah, Pa khi rhawm pa geu",
-        "Nawh, Tom ex deuh uik piang khu dee tan heue,",
-        "Kheu bwan son pa tawx Nawh, Mai pa gaux rhawm tawx",
-        "Nawh, Mawh son kix pa sang cu mai nghiiet heue.",
-        "Cu mai nghiiet heue, Kheu krax tang nyaing ang koe, Son sang",
-        "gaux rhawm daux Ye sux, Lheu khaing pa cu nghiiet heue."
-      ],
-      "timing": "Deeh Rhax"
+      "lines": [
+        { "main": "Ex ang lai pon tawng kah, Pa khi rhawm pa geu" },
+        { "main": "Nawh, Tom ex deuh uik piang khu dee tan heue," },
+        { "main": "Kheu bwan son pa tawx Nawh, Mai pa gaux rhawm tawx" },
+        { "main": "Nawh, Mawh son kix pa sang cu mai nghiiet heue." },
+        { "main": "Cu mai nghiiet heue, Kheu krax tang nyaing ang koe, Son sang" },
+        { "main": "gaux rhawm daux Ye sux, Lheu khaing pa cu nghiiet heue." }
+      ]
     },
     {
       "verseNo": 5,
-      "lyrics": [
-        "Ex ang lai pon tawng kah, Pa gaux rhawm krax moh",
-        "Nawh, Phan ang mawh nan, hu daux krax dex Nawh,",
-        "Pa njie Nawh ex sang yuh, Dee ploi Nawh ex sang",
-        "hu, Ang koe dee lhat, cu mai nghiiet khaing heue.",
-        "Cu mai nghiiet heue, Kheu krax tang nyaing ang koe, Son sang",
-        "gaux rhawm daux Ye sux, Lheu khaing pa cu nghiiet heue."
+      "lines": [
+        { "main": "Ex ang lai pon tawng kah, Pa gaux rhawm krax moh" },
+        { "main": "Nawh, Phan ang mawh nan, hu daux krax dex Nawh," },
+        { "main": "Pa njie Nawh ex sang yuh, Dee ploi Nawh ex sang" },
+        { "main": "hu, Ang koe dee lhat, cu mai nghiiet khaing heue." },
+        { "main": "Cu mai nghiiet heue, Kheu krax tang nyaing ang koe, Son sang" },
+        { "main": "gaux rhawm daux Ye sux, Lheu khaing pa cu nghiiet heue." }
       ]
     },
     {
       "verseNo": 6,
-      "lyrics": [
-        "Daux pa yuh paox pie mhawm, Ex tag ngawm liiep caong",
-        "Nawh, Phan ang mawh nan, hu daux krax dex Nawh,",
-        "Pa njie Nawh ex sang yuh, Dee ploi Nawh ex sang",
-        "hu, Ang koe dee lhat, cu mai nghiiet khaing heue.",
-        "Cu mai nghiiet heue, Kheu krax tang nyaing ang koe, Son sang",
-        "gaux rhawm daux Ye sux, Lheu khaing pa cu nghiiet heue."
+      "lines": [
+        { "main": "Daux pa yuh paox pie mhawm, Ex tag ngawm liiep caong" },
+        { "main": "Nawh, Phan ang mawh nan, hu daux krax dex Nawh," },
+        { "main": "Pa njie Nawh ex sang yuh, Dee ploi Nawh ex sang" },
+        { "main": "hu, Ang koe dee lhat, cu mai nghiiet khaing heue." },
+        { "main": "Cu mai nghiiet heue, Kheu krax tang nyaing ang koe, Son sang" },
+        { "main": "gaux rhawm daux Ye sux, Lheu khaing pa cu nghiiet heue." }
       ]
     }
   ]
- },
-
- {
+},
+{
   "id": 220,
   "title": "PA HU EX TIN ANG LAI RHEUNG KAH",
   "subtitle": "Twill Not Be Long",
@@ -1051,49 +1157,55 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Pa huh ex ting ang lai rehung kah, Can ngia mai",
-        "pa lih rawm ngai kawx, Tag khran luan, mai khawmuik",
-        "tag mawh, Pa blang praix, ang koe puk pak rawm.",
-        "Kawn hu, Klawng faik, Ex ang lhat rhawm rhi",
-        "Ex pa mawh nyo ca keud grawng nyiiex mhawm tix."
+      "lines": [
+        { "main": "Pa huh ex ting ang lai rehung kah, Can ngia mai" },
+        { "main": "pa lih rawm ngai kawx, Tag khran luan, mai khawmuik" },
+        { "main": "tag mawh, Pa blang praix, ang koe puk pak rawm." },
+        { "main": "Kawn hu, Klawng faik, Ex ang lhat rhawm mai",
+          "harmony" : "Kawn hu, Klawng faik,"
+        },
+        { "main": "Ex pa mawh nyo ca keud grawng nyiiex mhawm tix." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Ang lai rehung viang rhawm rhi pa koe, Krax pot",
-        "ce pot grai uik heue, Mai viang yaox pa khi rhawm",
-        "rhi kawx, “Ang lai rehung ex sang dee pup kah.”",
-        "Kawn hu, Klawng faik,",
-        "Ex pa mawh nyo ca keud grawng nyiiex mhawm tix."
+      "lines": [
+        { "main": "Ang lai rehung viang rhawm rhi pa koe, Krax pot" },
+        { "main": "ce pot grai uik heue, Mai viang yaox pa khi rhawm" },
+        { "main": "rhi kawx, “Ang lai rehung ex sang dee pup kah.”" },
+        { "main": "Kawn hu, Klawng faik, Ex ang lhat rhawm mai",
+          "harmony" : "Kawn hu, Klawng faik,"
+        },
+        { "main": "Ex pa mawh nyo ca keud grawng nyiiex mhawm tix." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Ex khi rhawm yam pwi pa moh ex , Yip ngai daux",
-        "si ngaix luan kkhan kix, Lox rhax ah kix goitk khai",
-        "mawh pa, “Ang lai rehung ex sang dee pup kah.”",
-        "Kawn hu, Klawng faik,",
-        "Ex pa mawh nyo ca keud grawng nyiiex mhawm tix."
-      ],
-      "timing": "Deeh Rhax"
+      "lines": [
+        { "main": "Ex khi rhawm yam pwi pa moh ex , Yip ngai daux" },
+        { "main": "si ngaix luan kkhan kix, Lox rhax ah kix goitk khai" },
+        { "main": "mawh pa, “Ang lai rehung ex sang dee pup kah.”" },
+        { "main": "Kawn hu, Klawng faik, Ex ang lhat rhawm mai",
+          "harmony" : "Kawn hu, Klawng faik,"
+        },
+        { "main": "Ex pa mawh nyo ca keud grawng nyiiex mhawm tix." }
+      ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Viang krax daux tiag pa hu ex kah, Nu mai koe",
-        "kat lawm lawx lawx kawx, Phan ex koe krax yum rhawm",
-        "mawh mawh, “Ang lai rehung tag rehung tag hoek dee gaux rhawm.”",
-        "Kawn hu, Klawng faik,",
-        "Ex pa mawh nyo ca keud grawng nyiiex mhawm tix."
+      "lines": [
+        { "main": "Viang krax daux tiag pa hu ex kah, Nu mai koe" },
+        { "main": "kat lawm lawx lawx kawx, Phan ex koe krax yum rhawm" },
+        { "main": "mawh mawh, “Ang lai rehung tag rehung tag hoek dee gaux rhawm.”" },
+        { "main": "Kawn hu, Klawng faik, Ex ang lhat rhawm mai",
+          "harmony" : "Kawn hu, Klawng faik,"
+        },
+        { "main": "Ex pa mawh nyo ca keud grawng nyiiex mhawm tix." }
       ]
     }
   ]
- },
-
- {
+},
+{
   "id": 221,
   "title": "AUX ANG LAI SANG RAWG KRAUNG HAKTIEX",
   "subtitle": "I Would Not Ask For Earthly Store",
@@ -1102,55 +1214,62 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Aux ang lai sang rawg kraung hak tiex, Maix tag tawx pa",
-        "lo aux, Aux si mie tip on ljeu khaing in, Ngai ceu",
-        "pa chix ti yaox, Kaing can pa khaw aux ti yuh",
-        "khaix, Son yuh een rhawm ka Maix ku ngaix.",
-        "Rhawm aux sang rhax lai jheeng jheeng, Yam kawm aux ka",
-        "Khaoxlhak, (khaoxlhak) Kheu rhawm dee laux dex caong Ye sux, Yam",
-        "yum rhawm mai po ing heue, Yam yum rhawm mai po ing heue."
+      "lines": [
+        { "main": "Aux ang lai sang rawg kraung hak tiex, Maix tag tawx pa" },
+        { "main": "lo aux, Aux si mie tip on ljeu khaing in, Ngai ceu" },
+        { "main": "pa chix ti yaox, Kaing can pa khaw aux ti yuh" },
+        { "main": "khaix, Son yuh een rhawm ka Maix ku ngaix." },
+        { "main": "Rhawm aux sang rhax lai jheeng jheeng, Yam kawm aux ka",
+          "harmony" : "jheeng jheeng, jheeng jheeng,"
+        },
+        { "main": "Khaoxlhak, (khaoxlhak) Kheu rhawm dee laux dex caong Ye sux, Yam" },
+        { "main": "yum rhawm mai po ing heue, Yam yum rhawm mai po ing heue." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Aux ang si mie tip on pa pwi, Hak tiex si mie",
-        "ti yaox, Ceu pa chix aux, aux gaux rhawm yuh, Tang ceu",
-        "deuh mai Maix Cao, Aux fax rhawm kheu aux hoit yuh",
-        "tawng, Pwi een rhawm ka Nawh pon lak sawng.",
-        "Rhawm aux sang rhax lai jheeng jheeng, Yam kawm aux ka",
-        "Khaoxlhak, (khaoxlhak) Kheu rhawm dee laux dex caong Ye sux, Yam",
-        "yum rhawm mai po ing heue, Yam yum rhawm mai po ing heue."
+      "lines": [
+        { "main": "Aux ang si mie tip on pa pwi, Hak tiex si mie" },
+        { "main": "ti yaox, Ceu pa chix aux, aux gaux rhawm yuh, Tang ceu" },
+        { "main": "deuh mai Maix Cao, Aux fax rhawm kheu aux hoit yuh" },
+        { "main": "tawng, Pwi een rhawm ka Nawh pon lak sawng." },
+        { "main": "Rhawm aux sang rhax lai jheeng jheeng, Yam kawm aux ka",
+          "harmony" : "jheeng jheeng, jheeng jheeng,"
+        },
+        { "main": "Khaoxlhak, (khaoxlhak) Kheu rhawm dee laux dex caong Ye sux, Yam" },
+        { "main": "yum rhawm mai po ing heue, Yam yum rhawm mai po ing heue." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Aux yaox ceu pa khi rhawm mie ding, Aux ang tik pa",
-        "yuh aux, Aux rawg pa im ju son Maix khaing, Ti yuh",
-        "a lo Maix Cao, Kieh a lo Cao mawh cie aux",
-        "jheeng, Yam lawg krax ing ks nyiiex aux long.",
-        "Rhawm aux sang rhax lai jheeng jheeng, Yam kawm aux ka",
-        "Khaoxlhak, (khaoxlhak) Kheu rhawm dee laux dex caong Ye sux, Yam",
-        "yum rhawm mai po ing heue, Yam yum rhawm mai po ing heue."
+      "lines": [
+        { "main": "Aux yaox ceu pa khi rhawm mie ding, Aux ang tik pa" },
+        { "main": "yuh aux, Aux rawg pa im ju son Maix khaing, Ti yuh" },
+        { "main": "a lo Maix Cao, Kieh a lo Cao mawh cie aux" },
+        { "main": "jheeng, Yam lawg krax ing ks nyiiex aux long." },
+        { "main": "Rhawm aux sang rhax lai jheeng jheeng, Yam kawm aux ka",
+          "harmony" : "jheeng jheeng, jheeng jheeng,"
+        },
+        { "main": "Khaoxlhak, (khaoxlhak) Kheu rhawm dee laux dex caong Ye sux, Yam" },
+        { "main": "yum rhawm mai po ing heue, Yam yum rhawm mai po ing heue." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Khaix hoit yuh aux pa yuh tix uik, Aux tiang rawm klawng",
-        "yum au, Si yiex eue, yam hoek aux toi rawm, kieh ju",
-        "ot mai Maix tan, Mai gau pa ang aux chix tawng",
-        "tin, Mawh kheu ti moh Maix aux nie ding.",
-        "Rhawm aux sang rhax lai jheeng jheeng, Yam kawm aux ka",
-        "Khaoxlhak, (khaoxlhak) Kheu rhawm dee laux dex caong Ye sux, Yam",
-        "yum rhawm mai po ing heue, Yam yum rhawm mai po ing heue."
+      "lines": [
+        { "main": "Khaix hoit yuh aux pa yuh tix uik, Aux tiang rawm klawng" },
+        { "main": "yum au, Si yiex eue, yam hoek aux toi rawm, kieh ju" },
+        { "main": "ot mai Maix tan, Mai gau pa ang aux chix tawng" },
+        { "main": "tin, Mawh kheu ti moh Maix aux nie ding." },
+        { "main": "Rhawm aux sang rhax lai jheeng jheeng, Yam kawm aux ka",
+          "harmony" : "jheeng jheeng, jheeng jheeng,"
+        },
+        { "main": "Khaoxlhak, (khaoxlhak) Kheu rhawm dee laux dex caong Ye sux, Yam" },
+        { "main": "yum rhawm mai po ing heue, Yam yum rhawm mai po ing heue." }
       ]
     }
   ]
 },
-
 {
   "id": 222,
   "title": "PRAIX DEE LAUX EUE, AUX BYAONG KA MAIX",
@@ -1160,47 +1279,62 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Praix dee laux eue, aux byaong ka maix,",
-        "Aux pon ti yaox lai mawx? Aux pon deuh kraung naing tix lai mawx?",
-        "Mai ot mhawm daux nyiiex heue,",
-        "Ye sux, Yuh kaing tom hoek Ye sux, Yuh kaing",
-        "tom hoek Ye sux, Mai Nawh sang teei ex ing."
+      "lines": [
+        { "main": "Praix dee laux eue, aux byaong ka maix," },
+        { "main": "Aux pon ti yaox lai mawx? Aux pon deuh kraung naing tix lai mawx?" },
+        { "main": "Mai ot mhawm daux nyiiex heue," },
+        { "main": "Ye sux, Yuh kaing tom hoek Ye sux, Yuh kaing",
+          "harmony" : "Yuh kaing, Yuh"
+        },
+        { "main": "tom hoek Ye sux, Mai Nawh sang teei ex ing.",
+           "harmony" : "kaing,"
+        }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Aux ang tawng ceu laux mai Ye sux khrit, Nawhn hie aux ot",
-        "rhawm aux, Hak tiex in mawh daux tiag khi rhaawm,",
-        "Ang lai mawh dee ot aux. Yuh kaing tom hoek",
-        "Ye sux, Yuh kaing tom hoek Ye sux, Yuh kaing",
-        "tom hoek Ye sux, Mai Nawh sang teei ex ing."
+      "lines": [
+        { "main": "Aux ang tawng ceu laux mai Ye sux khrit, Nawhn hie aux ot" },
+        { "main": "rhawm aux, Hak tiex in mawh daux tiag khi rhaawm," },
+        { "main": "Ang lai mawh dee ot aux." },
+        { "main": "Ye sux, Yuh kaing tom hoek Ye sux, Yuh kaing",
+          "harmony" : "Yuh kaing, Yuh"
+        },
+        { "main": "tom hoek Ye sux, Mai Nawh sang teei ex ing.",
+           "harmony" : "kaing,"
+        }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Aux sawg dee laux mai Ye sux Khrit, Nawhn hie aux ot",
-        "mai Tix, Mai nhie aux neung ka piang naok Nawh,",
-        "Tom teei aux ing nyiiex tix. Yuh kaing,",
-        "Ye sux, Yuh kaing tom hoek Ye sux, Yuh kaing",
-        "tom hoek Ye sux, Mai Nawh sang teei ex ing."
+      "lines": [
+        { "main": "Aux sawg dee laux mai Ye sux Khrit, Nawhn hie aux ot" },
+        { "main": "mai Tix, Mai nhie aux neung ka piang naok Nawh," },
+        { "main": "Tom teei aux ing nyiiex tix." },
+        { "main": "Ye sux, Yuh kaing tom hoek Ye sux, Yuh kaing",
+          "harmony" : "Yuh kaing, Yuh"
+        },
+        { "main": "tom hoek Ye sux, Mai Nawh sang teei ex ing.",
+           "harmony" : "kaing,"
+        }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Aux sawg dee ot mai Cao Taoh aux, Aaux ang baox hu",
-        "vung viang, Aux sang tiag tiang rawm yum mai Nawh Cao,",
-        "Mai hoek nyiiex rao ma long.",
-        "Ye sux, Yuh kaing tom hoek Ye sux, Yuh kaing",
-        "tom hoek Ye sux, Mai Nawh sang teei ex ing."
+      "lines": [
+        { "main": "Aux sawg dee ot mai Cao Taoh aux, Aaux ang baox hu" },
+        { "main": "vung viang, Aux sang tiag tiang rawm yum mai Nawh Cao," },
+        { "main": "Mai hoek nyiiex rao ma long." },
+        { "main": "Ye sux, Yuh kaing tom hoek Ye sux, Yuh kaing",
+          "harmony" : "Yuh kaing, Yuh"
+        },
+        { "main": "tom hoek Ye sux, Mai Nawh sang teei ex ing.",
+           "harmony" : "kaing,"
+        }
       ]
     }
   ]
 },
-
 {
   "id": 223,
   "title": "KHEX LHAT MAIX GRAWNG PWI KOENGTAG PEX KA MAIX LIE?",
@@ -1210,43 +1344,54 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Khex lhat maix grawng pwi koeng tag pex ka maix lie?",
-        "Koe pa faik dex ka maix, nie faik plak lie?",
-        "Paoh ka si viex pa hoit nyeep ka yam in heue,",
-        "Mai kieh riieng si ngaix laig heue. Kieh pa riieng si ngaix",
-        "laig heue, Kieh pa riieng si ngaix laig",
-        "heue, Paoh ka si viex pa hoik nyeep ka",
-        "yam in heue, Mai kieh riieng si ngaix laig heue."
+      "lines": [
+        { "main": "Khex lhat maix grawng pwi koeng tag pex ka maix lie?" },
+        { "main": "Koe pa faik dex ka maix, nie faik plak lie?" },
+        { "main": "Paoh ka si viex pa hoit nyeep ka yam in heue," },
+        { "main": "Mai kieh riieng si ngaix laig heue. Kieh pa riieng si ngaix" },
+        { "main": "laig heue, Kieh pa riieng si ngaix laig",
+          "harmony" : "Kieh laig ka heue, kieh"
+        },
+        { "main": "heue, Paoh ka si viex pa hoik nyeep ka",
+          "harmony" : "laig ka heue,"
+        },
+        { "main": "yam in heue, Mai kieh riieng si ngaix laig heue." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Khex iak krax um rhawm maix daux li Si yiex lie?",
-        "Ceu rawg maix bwan ka Si yiex ang lai pon lie?",
-        "Paoh ka si viex pa hoit nyeep ka yam in heue,",
-        "Mai kieh riieng si ngaix laig heue. Kieh pa riieng si ngaix",
-        "laig heue, Kieh pa riieng si ngaix laig",
-        "heue, Paoh ka si viex pa hoik nyeep ka",
-        "yam in heue, Mai kieh riieng si ngaix laig heue."
+      "lines": [
+        { "main": "Khex iak krax um rhawm maix daux li Si yiex lie?" },
+        { "main": "Ceu rawg maix bwan ka Si yiex ang lai pon lie?" },
+        { "main": "Paoh ka si viex pa hoit nyeep ka yam in heue," },
+        { "main": "Mai kieh riieng si ngaix laig heue. Kieh pa riieng si ngaix" },
+        { "main": "laig heue, Kieh pa riieng si ngaix laig",
+          "harmony" : "Kieh laig ka heue, kieh"
+        },
+        { "main": "heue, Paoh ka si viex pa hoik nyeep ka",
+          "harmony" : "laig ka heue,"
+        },
+        { "main": "yam in heue, Mai kieh riieng si ngaix laig heue." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Khex si mie maix tix hu krax haok rao ma lie?",
-        "Sang tik maix pa faik tix ot daox pon ngaix lie?",
-        "Paoh ka si viex pa hoit nyeep ka yam in heue,",
-        "Mai kieh riieng si ngaix laig heue. Kieh pa riieng si ngaix",
-        "laig heue, Kieh pa riieng si ngaix laig",
-        "heue, Paoh ka si viex pa hoik nyeep ka",
-        "yam in heue, Mai kieh riieng si ngaix laig heue."
+      "lines": [
+        { "main": "Khex si mie maix tix hu krax haok rao ma lie?" },
+        { "main": "Sang tik maix pa faik tix ot daox pon ngaix lie?" },
+        { "main": "Paoh ka si viex pa hoit nyeep ka yam in heue," },
+        { "main": "Mai kieh riieng si ngaix laig heue. Kieh pa riieng si ngaix" },
+        { "main": "laig heue, Kieh pa riieng si ngaix laig",
+          "harmony" : "Kieh laig ka heue, kieh"
+        },
+        { "main": "heue, Paoh ka si viex pa hoik nyeep ka",
+          "harmony" : "laig ka heue,"
+        },
+        { "main": "yam in heue, Mai kieh riieng si ngaix laig heue." }
       ]
     }
   ]
 },
-
 {
   "id": 224,
   "title": "PAW KROX TOM SANG PON MAIX TI YUH KAING CEU PA TING MIN",
@@ -1256,43 +1401,48 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Paw krox tom sang pon maix ti yuh kaing ceu pa ting min,",
-        "Paw krox ti jhan riieng dee si ngaix heue,",
-        "Ka kaing tom nie pa koe dex maix jheeng jheeng",
-        "yuh yam in, Kieh riieng ka daok dee ot maix heue.",
-        "Kieh riieng ka daok dee ot maix heue, Kieh",
-        "riieng ka daok dee ot maix heue, Maix teeh yaox ti thong pwi pa",
-        "lud krax si ngaix heue, Kieh riieng ka daok dee ot maix heue."
+      "lines": [
+        { "main": "Paw krox tom sang pon maix ti yuh kaing ceu pa ting min," },
+        { "main": "Paw krox ti jhan riieng dee si ngaix heue," },
+        { "main": "Ka kaing tom nie pa koe dex maix jheeng jheeng" },
+        { "main": "yuh yam in, Kieh riieng ka daok dee ot maix heue." },
+        { "main": "Kieh riieng ka daok dee ot maix heue, Kieh",
+          "harmony": "Kieh riieng ka daok dee ot maix ka son Ye sux heue."
+        },
+        { "main": "riieng ka daok dee ot maix heue, Maix teeh yaox ti thong pwi pa" },
+        { "main": "lud krax si ngaix heue, Kieh riieng ka daok dee ot maix heue." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Son sang grai pai awm pa ceep long maix pon ti teem yuh,",
-        "Paw kieh thox krax yuh tix, ti ru heue,",
-        "Viang lox rhax kieh gaux rhawm mai laig ngie daux",
-        "rhawm ti mu, Kieh riieng ka daok dee ot maix heue.",
-        "Kieh riieng ka daok dee ot maix heue, Kieh",
-        "riieng ka daok dee ot maix heue, Maix teeh yaox ti thong pwi pa",
-        "lud krax si ngaix heue, Kieh riieng ka daok dee ot maix heue."
+      "lines": [
+        { "main": "Son sang grai pai awm pa ceep long maix pon ti teem yuh," },
+        { "main": "Paw kieh thox krax yuh tix, ti ru heue," },
+        { "main": "Viang lox rhax kieh gaux rhawm mai laig ngie daux" },
+        { "main": "rhawm ti mu, Kieh riieng ka daok dee ot maix heue." },
+        { "main": "Kieh riieng ka daok dee ot maix heue, Kieh",
+          "harmony": "Kieh riieng ka daok dee ot maix ka son Ye sux heue."
+        },
+        { "main": "riieng ka daok dee ot maix heue, Maix teeh yaox ti thong pwi pa" },
+        { "main": "lud krax si ngaix heue, Kieh riieng ka daok dee ot maix heue." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Can pa chix yuh maix khawm uik, koe ceu pa yuh tin kah,",
-        "Kieh jhan riieng awm Geang Pon ngawp tin heue,",
-        "Viang khaing taix maix kawx teeeh yaox ti tawx bluah",
-        "im ju kah, Kieh riieng ka daok dee ot maix heue.",
-        "Kieh riieng ka daok dee ot maix heue, Kieh",
-        "riieng ka daok dee ot maix heue, Maix teeh yaox ti thong pwi pa",
-        "lud krax si ngaix heue, Kieh riieng ka daok dee ot maix heue."
+      "lines": [
+        { "main": "Can pa chix yuh maix khawm uik, koe ceu pa yuh tin kah," },
+        { "main": "Kieh jhan riieng awm Geang Pon ngawp tin heue," },
+        { "main": "Viang khaing taix maix kawx teeeh yaox ti tawx bluah" },
+        { "main": "im ju kah, Kieh riieng ka daok dee ot maix heue." },
+        { "main": "Kieh riieng ka daok dee ot maix heue, Kieh",
+          "harmony": "Kieh riieng ka daok dee ot maix ka son Ye sux heue."
+        },
+        { "main": "riieng ka daok dee ot maix heue, Maix teeh yaox ti thong pwi pa" },
+        { "main": "lud krax si ngaix heue, Kieh riieng ka daok dee ot maix heue." }
       ]
     }
   ]
 },
-
 {
   "id": 225,
   "title": "PHAN VEEI CEU PA FAIK KHEEM KA",
@@ -1302,46 +1452,45 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Phan veei ceu pa faik kheem ka yam hu maix ka krax,",
-        "Paw khi kheu hoek veei khan kix, rhax lox gaux rhawm kah,",
-        "Koe pa gaux rhawm phan maix teei, tag khran deeh riieng heue,",
-        "Pai awm tag deeh riieng khawm uik, phan rhawm maix khaw heue.",
-        "Phan rhawm maix khaw heue, phan rhawm maix khaw heue,",
-        "Tag koe lox rhax gaux rhawm viang faik pon sawm heue,",
-        "Phan rhawm maix khaw heue, phan rhawm maix khaw heue, Pai awm",
-        "tag sand deeh riieng khawm uik, phan rhawm maix khaw heue."
+      "lines": [
+        { "main": "Phan veei ceu pa faik kheem ka yam hu maix ka krax," },
+        { "main": "Paw khi kheu hoek veei khan kix, rhax lox gaux rhawm kah," },
+        { "main": "Koe pa gaux rhawm phan maix teei, tag khran deeh riieng heue," },
+        { "main": "Pai awm tag deeh riieng khawm uik, phan rhawm maix khaw heue." },
+        { "main": "Phan rhawm maix khaw heue, phan rhawm maix khaw heue," },
+        { "main": "Tag koe lox rhax gaux rhawm viang faik pon sawm heue," },
+        { "main": "Phan rhawm maix khaw heue, phan rhawm maix khaw heue, Pai awm" },
+        { "main": "tag sand deeh riieng khawm uik, phan rhawm maix khaw heue." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Pa im ju maix tin hoit naog krax khi krax glaoh lie?",
-        "Nyiah ka ceeix ceeix yam hu maix, teem viex beeh tang kaux,",
-        "Maix tag pi awm krax khi tix, yam teem tang kaux heue,",
-        "Tag sang blang praix mai koek kah, phan rhawm maix khaw heue.",
-        "Phan rhawm maix khaw heue, phan rhawm maix khaw heue,",
-        "Tag koe lox rhax gaux rhawm viang faik pon sawm heue,",
-        "Phan rhawm maix khaw heue, phan rhawm maix khaw heue, Pai awm",
-        "tag sand deeh riieng khawm uik, phan rhawm maix khaw heue."
+      "lines": [
+        { "main": "Pa im ju maix tin hoit naog krax khi krax glaoh lie?" },
+        { "main": "Nyiah ka ceeix ceeix yam hu maix, teem viex beeh tang kaux," },
+        { "main": "Maix tag pi awm krax khi tix, yam teem tang kaux heue," },
+        { "main": "Tag sang blang praix mai koek kah, phan rhawm maix khaw heue." },
+        { "main": "Phan rhawm maix khaw heue, phan rhawm maix khaw heue," },
+        { "main": "Tag koe lox rhax gaux rhawm viang faik pon sawm heue," },
+        { "main": "Phan rhawm maix khaw heue, phan rhawm maix khaw heue, Pai awm" },
+        { "main": "tag sand deeh riieng khawm uik, phan rhawm maix khaw heue." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Khaing greem rawm rha tai pa gauxrhawm chix lih pruh kah,",
-        "Khaing pa faik pon sawm pa riieng pon ngawp chix lih kah,",
-        "Paw laux rhawm ka ceu ngah maix tag sang pex heue,",
-        "Tag pon pa laux lee pwi pex, phan rhawm maix khaw heue.",
-        "Phan rhawm maix khaw heue, phan rhawm maix khaw heue,",
-        "Tag koe lox rhax gaux rhawm viang faik pon sawm heue,",
-        "Phan rhawm maix khaw heue, phan rhawm maix khaw heue, Pai awm",
-        "tag sand deeh riieng khawm uik, phan rhawm maix khaw heue."
+      "lines": [
+        { "main": "Khaing greem rawm rha tai pa gauxrhawm chix lih pruh kah," },
+        { "main": "Khaing pa faik pon sawm pa riieng pon ngawp chix lih kah," },
+        { "main": "Paw laux rhawm ka ceu ngah maix tag sang pex heue," },
+        { "main": "Tag pon pa laux lee pwi pex, phan rhawm maix khaw heue." },
+        { "main": "Phan rhawm maix khaw heue, phan rhawm maix khaw heue," },
+        { "main": "Tag koe lox rhax gaux rhawm viang faik pon sawm heue," },
+        { "main": "Phan rhawm maix khaw heue, phan rhawm maix khaw heue, Pai awm" },
+        { "main": "tag sand deeh riieng khawm uik, phan rhawm maix khaw heue." }
       ]
     }
   ]
 },
-
 {
   "id": 226,
   "title": "AUX NIED TIX LAWNG KRAX HU DEE LONG",
@@ -1395,7 +1544,6 @@
     }
   ]
 },
-
 {
   "id": 227,
   "title": "EX SANG GAUXRHAWM DAUX SIYIEX LIE?",
@@ -1405,55 +1553,78 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Ex sang gaux rhawm daux Si yiex lie? Si min ti yaox",
-        "cie Nawh, Pa pon ti yaox phan yum lox Nawh, Mai keud",
-        "koe mie ding awawx.",
-        "pa nhim si brawm, Mai ceu si ngax",
-        "Mai praixgaux rhawm, Ceu in koe",
-        "uik, daux Khrit son aux",
-        "Ah lox rhax pa gaux rhawm yaog yaw Nawh heue."
+      "lines": [
+        { "main": "Ex sang gaux rhawm daux Si yiex lie? Si min ti yaox" },
+        { "main": "cie Nawh, Pa pon ti yaox phan yum lox Nawh, Mai keud" },
+        { "main": "koe mie ding awawx." },
+        { "main": "pa nhim si brawm, Mai ceu si ngax",
+          "harmony": "Ploi pa nhim si brawm, Mai ceu"
+        },
+        { "main": "Mai praixgaux rhawm, Ceu in koe",
+          "harmony": "Si ngax, Mai praix gaux rhawm,"
+        },
+        { "main": "uik, daux Khrit son aux",
+          "harmony": "Ceu in koe uik, daux Khrit Son aux,"
+        },
+        { "main": "Ah lox rhax pa gaux rhawm yaog yaw Nawh heue." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Son phi map ku ceu koe bwan son, Pa ploi mai ang",
-        "teei ngawh, Mai daux pa ploi an aux nhim rhawm, Nhim rhawm",
-        "kheu nhamYe sux. Pa pluat ploi",
-        "pa nhim si brawm, Mai ceu si ngax",
-        "Mai praixgaux rhawm, Ceu in koe",
-        "uik, daux Khrit son aux",
-        "Ah lox rhax pa gaux rhawm yaog yaw Nawh heue."
+      "lines": [
+        { "main": "Son phi map ku ceu koe bwan son, Pa ploi mai ang" },
+        { "main": "teei ngawh, Mai daux pa ploi an aux nhim rhawm, Nhim rhawm" },
+        { "main": "kheu nhamYe sux. Pa pluat ploi" },
+        { "main": "pa nhim si brawm, Mai ceu si ngax",
+          "harmony": "Ploi pa nhim si brawm, Mai ceu"
+        },
+        { "main": "Mai praixgaux rhawm, Ceu in koe",
+          "harmony": "Si ngax, Mai praix gaux rhawm,"
+        },
+        { "main": "uik, daux Khrit son aux",
+          "harmony": "Ceu in koe uik, daux Khrit Son aux,"
+        },
+        { "main": "Ah lox rhax pa gaux rhawm yaog yaw Nawh heue." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Bwan chix yuh laux si awp si brawm, Phi map Nawh tawx",
-        "tom kud, Phan Khwan Si ngax koe ka daux rhawm, Kieh si",
-        "ngax khaing phi map Ploi pa nhim si brawm,",
-        "pa nhim si brawm, Mai ceu si ngax",
-        "Mai praixgaux rhawm, Ceu in koe",
-        "uik, daux Khrit son aux",
-        "Ah lox rhax pa gaux rhawm yaog yaw Nawh heue."
+      "lines": [
+        { "main": "Bwan chix yuh laux si awp si brawm, Phi map Nawh tawx" },
+        { "main": "tom kud, Phan Khwan Si ngax koe ka daux rhawm, Kieh si" },
+        { "main": "ngax khaing phi map Ploi pa nhim si brawm," },
+        { "main": "pa nhim si brawm, Mai ceu si ngax",
+          "harmony": "Ploi pa nhim si brawm, Mai ceu"
+        },
+        { "main": "Mai praixgaux rhawm, Ceu in koe",
+          "harmony": "Si ngax, Mai praix gaux rhawm,"
+        },
+        { "main": "uik, daux Khrit son aux",
+          "harmony": "Ceu in koe uik, daux Khrit Son aux,"
+        },
+        { "main": "Ah lox rhax pa gaux rhawm yaog yaw Nawh heue." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Si brawm kieh pex ju son Si yiex, Khwan Si ngax tawx",
-        "khawm heue, Nawh pa mawh ceu pa tawx Cao Khrit, Ot daux",
-        "rhawm ex uik heue.",
-        "pa nhim si brawm, Mai ceu si ngax",
-        "Mai praixgaux rhawm, Ceu in koe",
-        "uik, daux Khrit son aux",
-        "Ah lox rhax pa gaux rhawm yaog yaw Nawh heue."
+      "lines": [
+        { "main": "Si brawm kieh pex ju son Si yiex, Khwan Si ngax tawx" },
+        { "main": "khawm heue, Nawh pa mawh ceu pa tawx Cao Khrit, Ot daux" },
+        { "main": "rhawm ex uik heue." },
+        { "main": "pa nhim si brawm, Mai ceu si ngax",
+          "harmony": "Ploi pa nhim si brawm, Mai ceu"
+        },
+        { "main": "Mai praixgaux rhawm, Ceu in koe",
+          "harmony": "Si ngax, Mai praix gaux rhawm,"
+        },
+        { "main": "uik, daux Khrit son aux",
+          "harmony": "Ceu in koe uik, daux Khrit Son aux,"
+        },
+        { "main": "Ah lox rhax pa gaux rhawm yaog yaw Nawh heue." }
       ]
     }
   ]
 },
-
 {
   "id": 228,
   "title": "SIMIANG AUX SIMIE MAWH KAWN KHRIT",
@@ -1463,52 +1634,61 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Si miang aux si mie mawh Kawn Khrit, Daux rhawm",
-        "aux, daux rhawm aux, Si miang aux si",
-        "mie mawh Kawn Khrit, daux rhawm aux.",
-        "Daux rhawm aux, Daux rhawm aux"
+      "lines": [
+        { "main": "Si miang aux si mie mawh Kawn Khrit, Daux rhawm" },
+        { "main": "aux, daux rhawm aux, Si miang aux si" },
+        { "main": "mie mawh Kawn Khrit, daux rhawm aux." },
+        { "main": "Daux rhawm aux, Daux rhawm aux",
+          "harmony": "Daux rhawm aux, Daux rhawm aux"
+        }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Si miang aux si mie lheu chix moh, Daux rhawm",
-        "aux, daux rhawm aux, Si miang aux si",
-        "mie lheu chix moh, daux rhawm aux.",
-        "Daux rhawm aux, Daux rhawm aux"
+      "lines": [
+        { "main": "Si miang aux si mie lheu chix moh, Daux rhawm" },
+        { "main": "aux, daux rhawm aux, Si miang aux si" },
+        { "main": "mie lheu chix moh, daux rhawm aux." },
+        { "main": "Daux rhawm aux, Daux rhawm aux",
+          "harmony": "Daux rhawm aux, Daux rhawm aux"
+        }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Si miang aux si mie lheu si ngax, Daux rhawm",
-        "aux, daux rhawm aux, Si miang aux si",
-        "mie lheu si ngax, daux rhawm aux.",
-        "Daux rhawm aux, Daux rhawm aux"
+      "lines": [
+        { "main": "Si miang aux si mie lheu si ngax, Daux rhawm" },
+        { "main": "aux, daux rhawm aux, Si miang aux si" },
+        { "main": "mie lheu si ngax, daux rhawm aux." },
+        { "main": "Daux rhawm aux, Daux rhawm aux",
+          "harmony": "Daux rhawm aux, Daux rhawm aux"
+        }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Si miang aux ang rhawm awm Yu dax, Daux rhawm",
-        "aux, daux rhawm aux, Si miang aux si",
-        "rhawm awm Yu dax, daux rhawm aux.",
-        "Daux rhawm aux, Daux rhawm aux"
+      "lines": [
+        { "main": "Si miang aux ang rhawm awm Yu dax, Daux rhawm" },
+        { "main": "aux, daux rhawm aux, Si miang aux si" },
+        { "main": "rhawm awm Yu dax, daux rhawm aux." },
+        { "main": "Daux rhawm aux, Daux rhawm aux",
+          "harmony": "Daux rhawm aux, Daux rhawm aux"
+        }
       ]
     },
     {
       "verseNo": 5,
-      "lyrics": [
-        "Aux si mie awm Maix Ye sux eue, Daux rhawm",
-        "aux, daux rhawm aux, aux si mie awm",
-        "Maix Ye sux eue, daux rhawm aux.",
-        "Daux rhawm aux, Daux rhawm aux"
+      "lines": [
+        { "main": "Aux si mie awm Maix Ye sux eue, Daux rhawm" },
+        { "main": "aux, daux rhawm aux, aux si mie awm" },
+        { "main": "Maix Ye sux eue, daux rhawm aux." },
+        { "main": "Daux rhawm aux, Daux rhawm aux",
+          "harmony": "Daux rhawm aux, Daux rhawm aux"
+        }
       ]
     }
   ]
 },
-
 {
   "id": 229,
   "title": "AUX SIMIE RAH SEE",
@@ -1518,47 +1698,46 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Aux si mie rah see kheu pwi deuh rhawm ka aux,",
-        "Aux si mie ti si ngax kheu pwi keud kah,",
-        "Aux si mie tiiem riang kheu koe pa kham geu haoh,",
-        "Aux si mie kua, kheu haoh ceu pa ngah kah,",
-        "Aux si mie kua, kheu haoh ceu pa ngah kah."
+      "lines": [
+        { "main": "Aux si mie rah see kheu pwi deuh rhawm ka aux," },
+        { "main": "Aux si mie ti si ngax kheu pwi keud kah," },
+        { "main": "Aux si mie tiiem riang kheu koe pa kham geu haoh," },
+        { "main": "Aux si mie kua, kheu haoh ceu pa ngah kah," },
+        { "main": "Aux si mie kua, kheu haoh ceu pa ngah kah." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Aux si mie yuh paox pie ka can pwi uik heue,",
-        "Aux si mie tawx mai pi awm ka khawng phak,",
-        "Aux si mie tiiem rhawm kheu tawng iak riang tix heue,",
-        "Aux si mie maong, mai nyiah, maim oh mai yaog,",
-        "Aux si mie maong, mai nyiah, mai moh, mai yaog."
+      "lines": [
+        { "main": "Aux si mie yuh paox pie ka can pwi uik heue," },
+        { "main": "Aux si mie tawx mai pi awm ka khawng phak," },
+        { "main": "Aux si mie tiiem rhawm kheu tawng iak riang tix heue," },
+        { "main": "Aux si mie maong, mai nyiah, maim oh mai yaog," },
+        { "main": "Aux si mie maong, mai nyiah, mai moh, mai yaog." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Aux si mie tig au grawng Maix ku si ngaix heue,",
-        "Ka grawng lox keeing aux pa ot piang rao ma,",
-        "Kheu awn lox Maix aux si mie ti mhong ka heue,",
-        "Mai pa hoit mhong aux gaux rhawm mai yuh kah,",
-        "Mai pa hoit mhong aux gaux rhawm mai yuh kah."
+      "lines": [
+        { "main": "Aux si mie tig au grawng Maix ku si ngaix heue," },
+        { "main": "Ka grawng lox keeing aux pa ot piang rao ma," },
+        { "main": "Kheu awn lox Maix aux si mie ti mhong ka heue," },
+        { "main": "Mai pa hoit mhong aux gaux rhawm mai yuh kah," },
+        { "main": "Mai pa hoit mhong aux gaux rhawm mai yuh kah." }
       ]
     },
     {
       "verseNo": 4,
-      "lyrics": [
-        "Aux si mie rawg bwan ku bawg yam ku ngaix,",
-        "Aux si mie ti dex mai Si yiex jheeng jheeng,",
-        "Cox ka rhawm aux sang chix mhong lox awn Maix,",
-        "Aux si mie yum rhawm lawng krax hu Khrit an,",
-        "Aux si mie yum rhawm lawng krax hu Khrit an."
+      "lines": [
+        { "main": "Aux si mie rawg bwan ku bawg yam ku ngaix," },
+        { "main": "Aux si mie ti dex mai Si yiex jheeng jheeng," },
+        { "main": "Cox ka rhawm aux sang chix mhong lox awn Maix," },
+        { "main": "Aux si mie yum rhawm lawng krax hu Khrit an," },
+        { "main": "Aux si mie yum rhawm lawng krax hu Khrit an." }
       ]
     }
   ]
 },
-
 {
   "id": 230,
   "title": "MAWX PA YUH PAOX PIE MAI GAUXRHAWM MIE DING",
@@ -1568,41 +1747,898 @@
   "verses": [
     {
       "verseNo": 1,
-      "lyrics": [
-        "Mawx pa yuh paox pie, mai gaux rhawm mie ding, Yam neung",
-        "piang taix leeing ju leeing phan heue, Ting bwan son mai",
-        "koe krax nhim rhawm mie ding, Yam neung piang taix leeing",
-        "ju leeing phan heue. Neung heue,",
-        "Neung heue, Dee can pa lhat ang pon hoek kah",
-        "Neung piang Ye sux heue, Neung piang Ye sux heue,",
-        "Neung ka piang taix leeing ju leeing phan heue."
+      "lines": [
+        { "main": "Mawx pa yuh paox pie, mai gaux rhawm mie ding, Yam neung" },
+        { "main": "piang taix leeing ju leeing phan heue, Ting bwan son mai" },
+        { "main": "koe krax nhim rhawm mie ding, Yam neung piang taix leeing" },
+        { "main": "ju leeing phan heue. Neung heue," },
+        { "main": "Neung heue, Dee can pa lhat ang pon hoek kah",
+          "harmony": "Neung piang Ye sux heue,"
+        },
+        { "main": "Neung heue, Neung heue,",
+          "harmony": "Neung piang Ye sux heue, Neung piang Ye sux heue,"
+        },
+        { "main": "Neung ka piang taix leeing ju leeing phan heue." }
       ]
     },
     {
       "verseNo": 2,
-      "lyrics": [
-        "Pa lawg krax nyo in, gaux rhawm ka mie ding, Yam neung",
-        "piang taix leeing ju leeing phan heue, Tix ngaix hoit ti",
-        "ngaix krax hu riieng mie ding, Yam neung piang taix leeing",
-        "ju leeing phan heue. Neung piang Ye sux heue,",
-        "Neung heue, Dee can pa lhat ang pon hoek kah",
-        "Neung piang Ye sux heue, Neung piang Ye sux heue,",
-        "Neung ka piang taix leeing ju leeing phan heue."
+      "lines": [
+        { "main": "Pa lawg krax nyo in, gaux rhawm ka mie ding, Yam neung" },
+        { "main": "piang taix leeing ju leeing phan heue, Tix ngaix hoit ti" },
+        { "main": "ngaix krax hu riieng mie ding, Yam neung piang taix leeing" },
+        { "main": "ju leeing phan heue. Neung piang Ye sux heue," },
+        { "main": "Neung heue, Dee can pa lhat ang pon hoek kah",
+          "harmony": "Neung piang Ye sux heue,"
+        },
+        { "main": "Neung heue, Neung heue,",
+          "harmony": "Neung piang Ye sux heue, Neung piang Ye sux heue,"
+        },
+        { "main": "Neung ka piang taix leeing ju leeing phan heue." }
       ]
     },
     {
       "verseNo": 3,
-      "lyrics": [
-        "Aux koe ceu pa lhat, mai pa graung pa tix, Yam neung",
-        "piang taix leeing ju leeing phan heue, Aux koe krax nhim",
-        "rhawm kheu ot Si miang dex, Yam neung piang taix leeing",
-        "ju leeing phan heue.",
-        "Neung heue, Dee can pa lhat ang pon hoek kah",
-        "Neung piang Ye sux heue, Neung piang Ye sux heue,",
-        "Neung ka piang taix leeing ju leeing phan heue."
+      "lines": [
+        { "main": "Aux koe ceu pa lhat, mai pa graung pa tix, Yam neung" },
+        { "main": "piang taix leeing ju leeing phan heue, Aux koe krax nhim" },
+        { "main": "rhawm kheu ot Si miang dex, Yam neung piang taix leeing" },
+        { "main": "ju leeing phan heue." },
+        { "main": "Neung heue, Dee can pa lhat ang pon hoek kah",
+          "harmony": "Neung piang Ye sux heue,"
+        },
+        { "main": "Neung heue, Neung heue,",
+          "harmony": "Neung piang Ye sux heue, Neung piang Ye sux heue,"
+        },
+        { "main": "Neung ka piang taix leeing ju leeing phan heue." }
+      ]
+    }
+  ]
+},
+{
+  "id": 231,
+  "title": "HOEK, PWI MOH KA SIYIEX",
+  "subtitle": "We’re Marching To Zion",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Hoek, pwi moh ka Si yiex, kieh tawng krax gauxrhawm" },
+        { "main": "pex, Ah lox rhax nyawm ti nghiiet tau heue, Ah lox" },
+        { "main": "rhax nyawm ti nghiiet tau heue, Mai ah rob" },
+        { "main": "ka khaox lhak, mai ah rob ka khaox lhak." },
+        { "main": "lhak, mai ah rob ka khaox lhak." },
+        { "main": "Ex ca hu ka Zi on, Zi on pa mhawm, pa",
+          "harmony": "Ex ca haok hu ka Zi on, Zi on pa mhawm, pa"
+        },
+        { "main": "mhawm grang heue, Ex ca haok hu ka veng Zi on,",
+          "harmony": "Zi on, Zi on,"
+        },
+        { "main": "Veng pa jiet mhawm grang Si yiex heue." }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Kieh pa ang tawng Si yiex, yawg ti ang cu rhax" },
+        { "main": "lai, Viang mawh nan kawn Si miang rao ma, Viang mawh" },
+        { "main": "nan kawn Si miang rao ma, Kieh lox gaux" },
+        { "main": "rhawm tah hu, kieh lox gaux rhawm tah hu." },
+        { "main": "hu, kieh lox gaux rhawm tah hu." },
+        { "main": "Ex ca hu ka Zi on, Zi on pa mhawm, pa",
+          "harmony": "Ex ca haok hu ka Zi on, Zi on pa mhawm, pa"
+        },
+        { "main": "mhawm grang heue, Ex ca haok hu ka veng Zi on,",
+          "harmony": "Zi on, Zi on,"
+        },
+        { "main": "Veng pa jiet mhawm grang Si yiex heue." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Khaing gawng Zi on an tawx pa mawh tom nie ceu" },
+        { "main": "heue, Si voe sang hoek ex ka hoek ex ka rao ma, Si voe" },
+        { "main": "sang hoek ex ka rao ma, Mai hu ka" },
+        { "main": "krax khri tan, mai hu ka krax khri tan." },
+        { "main": "tan, mai hu ka krax khri tan." },
+        { "main": "Ex ca hu ka Zi on, Zi on pa mhawm, pa",
+          "harmony": "Ex ca haok hu ka Zi on, Zi on pa mhawm, pa"
+        },
+        { "main": "mhawm grang heue, Ex ca haok hu ka veng Zi on,",
+          "harmony": "Zi on, Zi on,"
+        },
+        { "main": "Veng pa jiet mhawm grang Si yiex heue." }
+      ]
+    },
+    {
+      "verseNo": 4,
+      "lines": [
+        { "main": "Kieh lox rhax ex si num, mai kieh rawm ngaix hit" },
+        { "main": "heue, Ex hu preeng praix E man noe lax, Ex hu" },
+        { "main": "preeng praix E man noe lax, Ka meung nie" },
+        { "main": "mhawm dee long, ka meung nie mhawm dee long." },
+        { "main": "long, ka meung nie mhawm dee long." },
+        { "main": "Ex ca hu ka Zi on, Zi on pa mhawm, pa",
+          "harmony": "Ex ca haok hu ka Zi on, Zi on pa mhawm, pa"
+        },
+        { "main": "mhawm grang heue, Ex ca haok hu ka veng Zi on,",
+          "harmony": "Zi on, Zi on,"
+        },
+        { "main": "Veng pa jiet mhawm grang Si yiex heue." }
+      ]
+    }
+  ]
+},
+{
+  "id": 232,
+  "title": "GAUXRHAWM, GAUXRHAWM PWI MHAWM GAUXRHAWM",
+  "subtitle": "Rejoice, Ye Saints",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Gaux rhawm, gaux rhawm pwi mhawm gaux rhawm, Khawm uik gaux" },
+        { "main": "rhawm tau heue, Kieh lox jheeh pex mai rhawm gauxrhawm," },
+        { "main": "Daux Cao Ye sux Khrit heue. Gaux rhawm," },
+        { "main": "Gaux rhawmm daux Ye sux, Gaux rhawm daux Ye sux leeing ju" },
+        { "main": "Gaux rhawm, Gaux rhawm daux Ye sux,",
+          "harmony": "daux Ye sux,"
+        },
+        { "main": "Mai aux baox ah gaux rhawm heue." }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Gaux rhawm, gaux rhawm yaog ka kaing pex, Mai yaog bwan" },
+        { "main": "Si yiex heue, Kheu CaoTaoh jaux nham son ju pex," },
+        { "main": "Pa ngawh mai jiet mhawm heue. daux Ye sux," },
+        { "main": "Gaux rhawmm daux Ye sux, Gaux rhawm daux Ye sux leeing ju" },
+        { "main": "Gaux rhawm, Gaux rhawm daux Ye sux,",
+          "harmony": "daux Ye sux,"
+        },
+        { "main": "Mai aux baox ah gaux rhawm heue." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Gaux rhawm, gaux rhawm kieh yaog yaw heue, Si voe dang" },
+        { "main": "ngeung Si yiex, Kheu kaoh pa yum mai yaox pa grai," },
+        { "main": "Mai pa vung viang deeh hoek." },
+        { "main": "Gaux rhawmm daux Ye sux, Gaux rhawm daux Ye sux leeing ju" },
+        { "main": "Gaux rhawm, Gaux rhawm daux Ye sux,",
+          "harmony": "daux Ye sux,"
+        },
+        { "main": "Mai aux baox ah gaux rhawm heue." }
+      ]
+    },
+    {
+      "verseNo": 4,
+      "lines": [
+        { "main": "Gaux rhawm, Ye sux sang khran hoek heue, Awm koe daux" },
+        { "main": "gum lox Nawh, Mai khrawm viex ing pwi taoh Tix heue," },
+        { "main": "Kie hot mai Nawh leeing ju." },
+        { "main": "Gaux rhawmm daux Ye sux, Gaux rhawm daux Ye sux leeing ju" },
+        { "main": "Gaux rhawm, Gaux rhawm daux Ye sux,",
+          "harmony": "daux Ye sux,"
+        },
+        { "main": "Mai aux baox ah gaux rhawm heue." }
+      ]
+    }
+  ]
+},
+{
+  "id": 233,
+  "title": "BLUH HING KA PIANG RAOMA",
+  "subtitle": "Ring the Bells of Heaven",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Bluh hing ka piang rao ma, gaux rhawm si ngaix heue," },
+        { "main": "Mawh kheu pwi lud krax tix kaux deeh hoek," },
+        { "main": "Jhak heue, Keeing Cao hu ried Nawh ka daux krax heue," },
+        { "main": "Ried kawn Nawh pa vung viang praix deeh hoek" },
+        { "main": "Ting bwan, ting bwan, kawn- cau Nawh rhax lai, Ting bwan, ting bwan" },
+        { "main": "Lox hing si – num ka, pwi ceu pa hoik hoek krax taoh khan- kix" },
+        { "main": "rhax lai, lox si-num awm rawm si- grit si- gra." }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Bluh hing ka piang rao ma, gaux rhawm si ngaix heue," },
+        { "main": "Kheu pa vung viang praix hoik deeh khaw paox," },
+        { "main": "Tik aux hoik luan khaing daux krax phi-map Nawh heue," },
+        { "main": "Mai deeh keh tix mawh kawn pa hoik taoh." },
+        { "main": "Ting bwan, ting bwan, kawn- cau Nawh rhax lai, Ting bwan, ting bwan" },
+        { "main": "Lox hing si – num ka, pwi ceu pa hoik hoek krax taoh khan- kix" },
+        { "main": "rhax lai, lox si-num awm rawm si- grit si- gra." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Bluh hing ka piang rao ma, yuh pwie ting si ngaix," },
+        { "main": "Kawn cau Si yiex rhax lai pa pex heue," },
+        { "main": "Krai lox gaux rhawm in heue, viex hu dee sin gai" },
+        { "main": "Kheu pwi tix kaux deeh keh si – ngaix heue." },
+        { "main": "Ting bwan, ting bwan, kawn- cau Nawh rhax lai, Ting bwan, ting bwan" },
+        { "main": "Lox hing si – num ka, pwi ceu pa hoik hoek krax taoh khan- kix" },
+        { "main": "rhax lai, lox si-num awm rawm si- grit si- gra." }
+      ]
+    }
+  ]
+},
+{
+  "id": 234,
+  "title": "GAUXRHAWM GAUXRHI KA DAUX SIYIEX",
+  "subtitle": "Be Glad in The Lord (Rejoice in The Lord)",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Gaux rhawm gaux rhi ka daux Si yiex, Pwi ceu pa" },
+        { "main": "rah rhawm khawm uik heue, Pex pa hoik laug ti teei" },
+        { "main": "Nawh Cao, Kieh krax khi rhawm khi rhi luan heue." },
+        { "main": "Gaux rhawm, Gaux rhawm, Gaux rhawm gaux rhi",
+          "harmony": "daux Si yiex gaux rhawm,"
+        },
+        { "main": "ka daux Si yiex, Gaux rhawm, Gaux",
+          "harmony": "gaux rhawm, daux Si yiex,"
+        },
+        { "main": "rhawm, Gaux rhawm gaux rhi ka daux Si yiex.",
+          "harmony": "gaux rhawm,"
+        }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Gaux rhawm kheu mawh Nawh Si miang ying, Ting piang rao" },
+        { "main": "ma mai hak tiex heue, Gum lox Nawh mawh cau pa" },
+        { "main": "kied ting, Nawh ting riang mai chix taoh ex heue." },
+        { "main": "Gaux rhawm, Gaux rhawm, Gaux rhawm gaux rhi",
+          "harmony": "daux Si yiex gaux rhawm,"
+        },
+        { "main": "ka daux Si yiex, Gaux rhawm, Gaux",
+          "harmony": "gaux rhawm, daux Si yiex,"
+        },
+        { "main": "rhawm, Gaux rhawm gaux rhi ka daux Si yiex.",
+          "harmony": "gaux rhawm,"
+        }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Yam yuh maix naing son pa mhawm an, Viang pwi koeng" },
+        { "main": "dex sang pex kawx heue, Kru naing Si yiex ang maix" },
+        { "main": "yaox an, Lheu hun khaing pwi koeng maix uik heue." },
+        { "main": "Gaux rhawm, Gaux rhawm, Gaux rhawm gaux rhi",
+          "harmony": "daux Si yiex gaux rhawm,"
+        },
+        { "main": "ka daux Si yiex, Gaux rhawm, Gaux",
+          "harmony": "gaux rhawm, daux Si yiex,"
+        },
+        { "main": "rhawm, Gaux rhawm gaux rhi ka daux Si yiex.",
+          "harmony": "gaux rhawm,"
+        }
+      ]
+    },
+    {
+      "verseNo": 4,
+      "lines": [
+        { "main": "Pon ngaix viang pa faik rob maix kawx, Plak rao ma" },
+        { "main": "viang pon sawm kheem kah, Paw kieh khwan maix koe krax" },
+        { "main": "khi awawx, Een rhawm tom pa lhat hoik luan heue." },
+        { "main": "Gaux rhawm, Gaux rhawm, Gaux rhawm gaux rhi",
+          "harmony": "daux Si yiex gaux rhawm,"
+        },
+        { "main": "ka daux Si yiex, Gaux rhawm, Gaux",
+          "harmony": "gaux rhawm, daux Si yiex,"
+        },
+        { "main": "rhawm, Gaux rhawm gaux rhi ka daux Si yiex.",
+          "harmony": "gaux rhawm,"
+        }
+      ]
+    },
+    {
+      "verseNo": 5,
+      "lines": [
+        { "main": "Gaux rhawm gaux rhi ka daux Si yiex, Ah lox rhax" },
+        { "main": "yaog yaw ceu kaux Nawh, Tauh ting mai ah lox rhax" },
+        { "main": "tix heue, Kieh lox Ha le li ya si num." },
+        { "main": "Gaux rhawm, Gaux rhawm, Gaux rhawm gaux rhi",
+          "harmony": "daux Si yiex gaux rhawm,"
+        },
+        { "main": "ka daux Si yiex, Gaux rhawm, Gaux",
+          "harmony": "gaux rhawm, daux Si yiex,"
+        },
+        { "main": "rhawm, Gaux rhawm gaux rhi ka daux Si yiex.",
+          "harmony": "gaux rhawm,"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": 235,
+  "title": "KOE PA DAOX DENG KA CEU PA HOIK TANG JU AUX",
+  "subtitle": "What a Wonderful Change in My Heart has (Since Jesus Came into My Heart)",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Koe pa daox deng ka ceu pa hoik tang ju aux" },
+        { "main": "heue, Khaix hoik laig Ye sux daux rhawm aux. Koe pa riieng" },
+        { "main": "daux ju aux pa hoik sawg aux rehung heue, Khaix hoik laig" },
+        { "main": "Ye sux daux rhawm aux, Khaix hoik laig Ye sux daux rhawm aux" },
+        { "main": "aux, Khaix hoik laig Ye sux daux rhawm aux," },
+        { "main": "Koe krax gaux rhawm daux ju aux awm puk pak" },
+        { "main": "Rawm ting, Khaix hoik laig Ye sux daux rhawm aux." }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Aux hoik koe krax keud pot ce pot pa lud krax cong" },
+        { "main": "heue, Khaix hoik laig Ye sux daux rhawm aux. Pai awm ang" },
+        { "main": "yum rhawm pa lung ang tie krax aux heue, Khaix hoik laig" },
+        { "main": "Ye sux daux rhawm aux, Khaix hoik laig Ye sux daux rhawm aux",
+          "harmony": "Ye sux daux rhawm aux, Khaix hoik laig Ye sux daux"
+        },
+        { "main": "aux, Khaix hoik laig Ye sux daux rhawm aux,",
+          "harmony": "rhawm aux, rhawm aux, Khaix hoik laig Ye sux daux rhawm aux,"
+        },
+        { "main": "Koe krax gaux rhawm daux ju aux awm puk pak",
+          "harmony": "rhawm aux,"
+         },
+        { "main": "Rawm ting, Khaix hoik laig Ye sux daux rhawm aux." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Aux ang lai vung viang ang lai deeh lud krax hu" },
+        { "main": "heue, Khaix hoik laig Ye sux daux rhawm aux. Mai phi map" },
+        { "main": "pa koe aux tom nie hoik si grhah heue, Khaix hoik laig" },
+        { "main": "Ye sux daux rhawm aux, Khaix hoik laig Ye sux daux rhawm aux",
+          "harmony": "Ye sux daux rhawm aux, Khaix hoik laig Ye sux daux"
+        },
+        { "main": "aux, Khaix hoik laig Ye sux daux rhawm aux,",
+          "harmony": "rhawm aux, rhawm aux, Khaix hoik laig Ye sux daux rhawm aux,"
+        },
+        { "main": "Koe krax gaux rhawm daux ju aux awm puk pak",
+          "harmony": "rhawm aux,"
+         },
+        { "main": "Rawm ting, Khaix hoik laig Ye sux daux rhawm aux." }
+      ]
+    },
+    {
+      "verseNo": 4,
+      "lines": [
+        { "main": "Yam in daux ngawt pa yum hoik koe pa riieng son" },
+        { "main": "aux, Khaix hoik laig Ye sux daux rhawm aux. Mai aux kok" },
+        { "main": "puan ka si viex veng plak toi ngawt an, Khaix hoik laig" },
+        { "main": "Ye sux daux rhawm aux, Khaix hoik laig Ye sux daux rhawm aux",
+          "harmony": "Ye sux daux rhawm aux, Khaix hoik laig Ye sux daux"
+        },
+        { "main": "aux, Khaix hoik laig Ye sux daux rhawm aux,",
+          "harmony": "rhawm aux, rhawm aux, Khaix hoik laig Ye sux daux rhawm aux,"
+        },
+        { "main": "Koe krax gaux rhawm daux ju aux awm puk pak",
+          "harmony": "rhawm aux,"
+         },
+        { "main": "Rawm ting, Khaix hoik laig Ye sux daux rhawm aux." }
+      ]
+    },
+    {
+      "verseNo": 5,
+      "lines": [
+        { "main": "Aux tawng grawng sang yaox ti hu ot daux veng an" },
+        { "main": "heue, Khaix hoik laig Ye sux daux rhawm aux. Aux gaux si" },
+        { "main": "le he si voek yam hu si voe heue, Khaix hoik laig" },
+        { "main": "Ye sux daux rhawm aux, Khaix hoik laig Ye sux daux rhawm aux",
+          "harmony": "Ye sux daux rhawm aux, Khaix hoik laig Ye sux daux"
+        },
+        { "main": "aux, Khaix hoik laig Ye sux daux rhawm aux,",
+          "harmony": "rhawm aux, rhawm aux, Khaix hoik laig Ye sux daux rhawm aux,"
+        },
+        { "main": "Koe krax gaux rhawm daux ju aux awm puk pak",
+          "harmony": "rhawm aux,"
+         },
+        { "main": "Rawm ting, Khaix hoik laig Ye sux daux rhawm aux." }
+      ]
+    }
+  ]
+},
+{
+  "id": 236,
+  "title": "KOE PA RIIRNG KA DAUX JU AUX SINGAIX",
+  "subtitle": "There is Sunshine in My Soul",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Koe pa riieng ka daux ju aux si ngaix, Pa riieng" },
+        { "main": "pa blon mhawm kah, Khaing pa riieng hak tiex" },
+        { "main": "khawm uik heue, Kheu Ye sux mawh riieng aux," },
+        { "main": "Koe pa riieng. Heue, Pa riieng ting" },
+        { "main": "bwan, Yam bawg nhim rhawm luan hu heue," },
+        { "main": "Yum Ye sux kieh yaox pak ngai nawh," },
+        { "main": "Koe pa riieng daux ju aux heue." }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Koe pa nyawm nghiiet daux ju aux si ngaix, Mawh lox" },
+        { "main": "rhax son Si miang, Ye sux nghiiet mai pon" },
+        { "main": "ti mhong heue, Lox rhax ang aux chix ah," },
+        { "main": "Koe pa riieng. Heue, Pa riieng ting" },
+        { "main": "bwan, Yam bawg nhim rhawm luan hu heue," },
+        { "main": "Yum Ye sux kieh yaox pak ngai nawh," },
+        { "main": "Koe pa riieng daux ju aux heue." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Koe pa nyawm rhawm daux ju aux si ngaix, Kheu yam" },
+        { "main": "ot Si miang dex, Si kaux nhim rhawm kok" },
+        { "main": "daux ju aux, Mai tai bwan son pruh heue," },
+        { "main": "Koe pa riieng. Heue, Pa riieng ting" },
+        { "main": "bwan, Yam bawg nhim rhawm luan hu heue," },
+        { "main": "Yum Ye sux kieh yaox pak ngai nawh," },
+        { "main": "Koe pa riieng daux ju aux heue." }
+      ]
+    },
+    {
+      "verseNo": 4,
+      "lines": [
+        { "main": "Koe pa gaux rhawm daux ju aux si ngaix, Pa moh" },
+        { "main": "yaog yaw, keud pot, Kheu bwan son pa tawx" },
+        { "main": "Nawh yam in, Mai pa sang tawx deeh long," },
+        { "main": "Koe pa riieng. Heue, Pa riieng ting" },
+        { "main": "bwan, Yam bawg nhim rhawm luan hu heue," },
+        { "main": "Yum Ye sux kieh yaox pak ngai nawh," },
+        { "main": "Koe pa riieng daux ju aux heue." }
+      ]
+    }
+  ]
+},
+{
+  "id": 237,
+  "title": "KHAX MOH YESUX MAWH PA DAOX AM",
+  "subtitle": "When We All Get to Heaven",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Krax moh ye sux mawh pa daox am," },
+        { "main": "krax moh Nawh, Ka daux meung pa jiet mhawm pruh riieng," },
+        { "main": "Nawh hoik cox dee ot son ex," },
+        { "main": "Nawh hoik cox dee ot son ex," },
+        { "main": "Yam hoek ex piang rao ma long, Ex pon tix",
+          "harmony": "Yam hoek ex piang rao ma long,"
+        },
+        { "main": "gaux rhawm gaux rhi ka mie ding,",
+          "harmony": "ex pon tix gaux rhawm gaux rhi ka mie ding,"
+        },
+        { "main": "Yam deeh yaox ka Ye sux, Gaux",
+          "harmony": "Yam seeh yaox ka Ye sux, Gaux"
+        },
+        { "main": "rhawm rhax lai yaog yaw ka Nawh.",
+          "harmony": "rhawm rhax lai yaog yaw Nawh, Yaog yaw Nawh."
+        }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Rhax lai yaog yaw" },
+        { "main": "kheem krax hu,Yam deeh hoek maix ka meung ting bwan," },
+        { "main": "Dee laux rhawm khi rhawm ang koe." },
+        { "main": "Dee laux rhawm khi rhawm ang koe." },
+        { "main": "Yam hoek ex piang rao ma long, Ex pon tix",
+          "harmony": "Yam hoek ex piang rao ma long,"
+        },
+        { "main": "gaux rhawm gaux rhi ka mie ding,",
+          "harmony": "ex pon tix gaux rhawm gaux rhi ka mie ding,"
+        },
+        { "main": "Yam deeh yaox ka Ye sux, Gaux",
+          "harmony": "Yam seeh yaox ka Ye sux, Gaux"
+        },
+        { "main": "rhawm rhax lai yaog yaw ka Nawh.",
+          "harmony": "rhawm rhax lai yaog yaw Nawh, Yaog yaw Nawh."
+        }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Yam mawh maix nyo lud krax hu tix," },
+        { "main": "sux ku ngaix, Viex khawm rhawm ti yuh kaing son Nawh," },
+        { "main": "Kieh maix naog krax pa nyawm rhawm." },
+        { "main": "Kieh maix naog krax pa nyawm rhawm." },
+        { "main": "Yam hoek ex piang rao ma long, Ex pon tix",
+          "harmony": "Yam hoek ex piang rao ma long,"
+        },
+        { "main": "gaux rhawm gaux rhi ka mie ding,",
+          "harmony": "ex pon tix gaux rhawm gaux rhi ka mie ding,"
+        },
+        { "main": "Yam deeh yaox ka Ye sux, Gaux",
+          "harmony": "Yam seeh yaox ka Ye sux, Gaux"
+        },
+        { "main": "rhawm rhax lai yaog yaw ka Nawh.",
+          "harmony": "rhawm rhax lai yaog yaw Nawh, Yaog yaw Nawh."
+        }
+      ]
+    },
+    {
+      "verseNo": 4,
+      "lines": [
+        { "main": "Viang pao awm hoik" },
+        { "main": "hu si voe, Meung rao ma hoik paoh siviex siang," },
+        { "main": "Kieh maix hu ka piang krax khri." },
+        { "main": "Kieh maix hu ka piang krax khri." },
+        { "main": "Yam hoek ex piang rao ma long, Ex pon tix",
+          "harmony": "Yam hoek ex piang rao ma long,"
+        },
+        { "main": "gaux rhawm gaux rhi ka mie ding,",
+          "harmony": "ex pon tix gaux rhawm gaux rhi ka mie ding,"
+        },
+        { "main": "Yam deeh yaox ka Ye sux, Gaux",
+          "harmony": "Yam seeh yaox ka Ye sux, Gaux"
+        },
+        { "main": "rhawm rhax lai yaog yaw ka Nawh.",
+          "harmony": "rhawm rhax lai yaog yaw Nawh, Yaog yaw Nawh."
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": 238,
+  "title": "AUX RUMRHAWM KAH",
+  "subtitle": "I Do Believe",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Aux taong taix mai rawg ka Maix, Pwi teem tang kaux" },
+        { "main": "ang koe, Phan Maix gwieh ti sin gai khaing aux," },
+        { "main": "Aux sang hu mai pwi mawx?" }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Kawn Ai Maix pa koe tix kaux khaing, Maix hoik tawx ka" },
+        { "main": "son ex, Tang kawn pwi hak tiex, Nawh hoik kham" },
+        { "main": "ti yum ka piang khaox lhak." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Ye sux eue, aux yum rhawm ka Maix, Aux rieb ka bwan" },
+        { "main": "son Maix, Aux lo Max, een rhawm ngie ka Maix," },
+        { "main": "Maix hoik yuh naog son aux." }
+      ]
+    },
+    {
+      "verseNo": 4,
+      "lines": [
+        { "main": "Awm aux hoik pon krax moh Keeing Cao, Kieh pwi hak tiex" },
+        { "main": "yum rhawm, Rawg bwan mai pau ti jhak ka Nawh," },
+        { "main": "Pon Khwan Si ngax Si ngeh." }
+      ]
+    }
+  ]
+},
+{
+  "id": 239,
+  "title": "IN MAWH GRAWNG BLON MHAWM",
+  "subtitle": "Tis the Grandest Theme (He is Able to Deliver Thee)",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "In mawh grawng blon mhawm pa hoik krai tom dix," },
+        { "main": "grawng blon mhawm ka son jheeh kawn pwi, In mawh grawng" },
+        { "main": "blon mhawm pa sax rhax hak tiex, “Si yiex ex sang pon ti" },
+        { "main": "taoh ka maix heue.” Nawh Cao sang pon ti",
+          "harmony": "Nawh Cao sang pon, Nawh Cao sang pon ti"
+        },
+        { "main": "taoh ka maix heue. Nawh Cao sang",
+          "harmony": "taoh ka maix heue, Nawh Cao sang pon, Nawh Cao sang pon ti"
+        },
+        { "main": "taoh ka maix heue, Viang ting phi map kawx, hu laux lee ka Nawh," },
+        { "main": "Si yiex ex sang pon ti taoh ka maix heue." }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "In mawh grawng blon mhawm sax mhong hak tiex heue," },
+        { "main": "grawng blon mhawm son ceu kawn pwi heue, In mawh grawng" },
+        { "main": "blon mhawm deeh krai hak tiex heue, “Si yiex ex sang pon ti" },
+        { "main": "taoh ka maix heue.” Nawh Cao sang pon ti",
+          "harmony": "Nawh Cao sang pon, Nawh Cao sang pon ti"
+        },
+        { "main": "taoh ka maix heue. Nawh Cao sang",
+          "harmony": "taoh ka maix heue, Nawh Cao sang pon, Nawh Cao sang pon ti"
+        },
+        { "main": "taoh ka maix heue, Viang ting phi map kawx, hu laux lee ka Nawh," },
+        { "main": "Si yiex ex sang pon ti taoh ka maix heue." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "In mawh grawng blon mhawm kieh lox nawh hu kah," },
+        { "main": "ting phi map mai ju pa taung kah, Yum rhawm jhak" },
+        { "main": "Si yiex, Nawh tag kieh mhawm kah, “Si yiex ex sang pon ti" },
+        { "main": "taoh ka maix heue.” Nawh Cao sang pon ti",
+          "harmony": "Nawh Cao sang pon, Nawh Cao sang pon ti"
+        },
+        { "main": "taoh ka maix heue. Nawh Cao sang",
+          "harmony": "taoh ka maix heue, Nawh Cao sang pon, Nawh Cao sang pon ti"
+        },
+        { "main": "taoh ka maix heue, Viang ting phi map kawx, hu laux lee ka Nawh," },
+        { "main": "Si yiex ex sang pon ti taoh ka maix heue." }
+      ]
+    }
+  ]
+},
+{
+  "id": 240,
+  "title": "YAM PA NHIM RHAWM KOE AWM RAWM KLAWNG",
+  "subtitle": "When Peace, Like A River",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Yam pa nhim rhawm koe awm rawm klawng pa hu" },
+        { "main": "heue, Yam khi rhawm awm puk pak rawm raux," },
+        { "main": "Yaox tix ang ah, Maix hoik gau kieh ah nin heue," },
+        { "main": "Mawh pa mhawmm, mawh pa mhawm son ju aux." },
+        { "main": "Mawh pa mhawm son ju aux,",
+          "harmony": "Mawh pa mhawm, son ju aux,"
+        },
+        { "main": "Mawh pa mhawm, mawh pa mhawm son ju aux." }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Yam tuk tiak Sa tan mai yaox krax khi rhawm" },
+        { "main": "rhi, Doh keud grawng pa ting bwan in heue," },
+        { "main": "Caox Khrit hoik cao rhawm ka aux pa iak riang tix," },
+        { "main": "Mai hoik jaux nham Nawh son ju aux heue." },
+        { "main": "Mawh pa mhawm son ju aux,",
+          "harmony": "Mawh pa mhawm, son ju aux,"
+        },
+        { "main": "Mawh pa mhawm, mawh pa mhawm son ju aux." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Kied nyawm rhawm yam keud grawng luan khaing phi map" },
+        { "main": "tix, Ang mawh ceeix ngie, mawh khawm uik heue," },
+        { "main": "Hoik tawk piang khaox lhak aux ang yaox tik awn klawd kah," },
+        { "main": "Ju aux eue, yaog yaw bwan Si yiex heue." },
+        { "main": "Mawh pa mhawm son ju aux,",
+          "harmony": "Mawh pa mhawm, son ju aux,"
+        },
+        { "main": "Mawh pa mhawm, mawh pa mhawm son ju aux." }
+      ]
+    },
+    {
+      "verseNo": 4,
+      "lines": [
+        { "main": "Kieh aux im ju son Si miang Ye sux Khrit" },
+        { "main": "ha, Phan yaox krax yum ang yuh tid tix," },
+        { "main": "Aux ang lhat lheu yam yum, awm yam kawn klaawd kah," },
+        { "main": "Maix tag tawx ju aux pa nhim rhawm tix." },
+        { "main": "Mawh pa mhawm son ju aux,",
+          "harmony": "Mawh pa mhawm, son ju aux,"
+        },
+        { "main": "Mawh pa mhawm, mawh pa mhawm son ju aux." }
+      ]
+    },
+    {
+      "verseNo": 5,
+      "lines": [
+        { "main": "Ex krox yam dee hoek Maix o si miang ex" },
+        { "main": "eue, Ex si mie ti hoek piang rao ma," },
+        { "main": "O teet tawng phiu kawn cau, O lox Si yiex eue," },
+        { "main": "Keud pot ting bwan, ju tag pon laux kah." },
+        { "main": "Mawh pa mhawm son ju aux,",
+          "harmony": "Mawh pa mhawm, son ju aux,"
+        },
+        { "main": "Mawh pa mhawm, mawh pa mhawm son ju aux." }
+      ]
+    }
+  ]
+},
+{
+  "id": 241,
+  "title": "AUX HOIK TAWNG KA LO AUX SIMIANG YESUX",
+  "subtitle": "Aux Lo Yesux (I Need Jesus)",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Aux hoik tawng ka lo aux Si miang Ye sux, Yam khi" },
+        { "main": "rhawm aux, Paox grawm awm Nawh ang koe, Aux gaux rhawm" },
+        { "main": "kheu hoik pon tix lo Ye sux, Viang pwi pon klawm cie" },
+        { "main": "tix, Phan mawh aux, lo Ye sux heue, Aux lo Ye" },
+        { "main": "sux, Aux lo Ye sux,Aux lo Ye sux ku",
+          "harmony": "ka Ye sux, Aux lo ngie ka Ye sux, Aux lo Ye sux ku"
+        },
+        { "main": "si ngaix, (ku si ngaix) Yam hax koek aux ka lo Nawh," },
+        { "main": "si ngaix, (ku si ngaix) Yam hax koek aux ka lo Nawh," },
+        { "main": "Yam kheem pai awm ka lo Nawh, Ka daux krax hu" },
+        { "main": "aux hu ngaix, Aux lo Ye sux heue." }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Pwi pa ting riang awm Ye sux aux lo heue, Paox grawm" },
+        { "main": "pa thong aux hu daux krax im ju, Yam ceep pwi" },
+        { "main": "koeng ka aux, aux lo Ye sux, Phan mawh aux nong nong" },
+        { "main": "aux hoik tawng som tix te te heue, Aux lo ngie" },
+        { "main": "sux, Aux lo Ye sux,Aux lo Ye sux ku",
+          "harmony": "ka Ye sux, Aux lo ngie ka Ye sux, Aux lo Ye sux ku"
+        },
+        { "main": "si ngaix, (ku si ngaix) Yam hax koek aux ka lo Nawh," },
+        { "main": "si ngaix, (ku si ngaix) Yam hax koek aux ka lo Nawh," },
+        { "main": "Yam kheem pai awm ka lo Nawh, Ka daux krax hu" },
+        { "main": "aux hu ngaix, Aux lo Ye sux heue." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Tom si dauh aux lo ka Si miang Ye sux, Paox grawm" },
+        { "main": "kawn phi map, pa awm Nawh anag koe, Aux lo Ye" },
+        { "main": "sux, Tang kaux ang chix ti lo, Nawh ting tiang mai koe" },
+        { "main": "krax cao rhawm, Aux li Ye sux heue," },
+        { "main": "sux, Aux lo Ye sux,Aux lo Ye sux ku",
+          "harmony": "ka Ye sux, Aux lo ngie ka Ye sux, Aux lo Ye sux ku"
+        },
+        { "main": "si ngaix, (ku si ngaix) Yam hax koek aux ka lo Nawh," },
+        { "main": "si ngaix, (ku si ngaix) Yam hax koek aux ka lo Nawh," },
+        { "main": "Yam kheem pai awm ka lo Nawh, Ka daux krax hu" },
+        { "main": "aux hu ngaix, Aux lo Ye sux heue." }
+      ]
+    }
+  ]
+},
+{
+  "id": 242,
+  "title": "ANG MAWH YAMIN DAUX NUM HOEK HKAIX",
+  "subtitle": "Not Now, But In The Coming Years (Sometime We’ll Understand)",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Ang mawh yam in daux num hoek khaix, Ha caw daux praix" },
+        { "main": "lheu mhawm an heue, Ex pon phat yuh tix jaux rawm ngai," },
+        { "main": "Ex tag tawng dee an tix bawg heue." },
+        { "main": "Een rhawm ka Si yiex ku ngaix heue, Pwi lhat kheu Nawh" },
+        { "main": "sang giex taix maix, Viang krax faik kawx ca yaog yaw heue," },
+        { "main": "Tix bawg, tix bawg ex tag tawng khaix." }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Pa yuh ex ang uik ka dee in, Ex tag yuh kieh" },
+        { "main": "uik dee an heue, Daux rao ma tag krai pa mox tin," },
+        { "main": "Yam an, yam annex tag tawng heue." },
+        { "main": "Een rhawm ka Si yiex ku ngaix heue, Pwi lhat kheu Nawh" },
+        { "main": "sang giex taix maix, Viang krax faik kawx ca yaog yaw heue," },
+        { "main": "Tix bawg, tix bawg ex tag tawng khaix." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Si yiex tawng krax, Nawh giex jiak saw, Nawh jhi ex yaox" },
+        { "main": "ang chix lud kah, Yam ang ex lih rawm ngai pon yaox," },
+        { "main": "Mawh tan, dee long ex tag tawng heue." },
+        { "main": "Een rhawm ka Si yiex ku ngaix heue, Pwi lhat kheu Nawh" },
+        { "main": "sang giex taix maix, Viang krax faik kawx ca yaog yaw heue," },
+        { "main": "Tix bawg, tix bawg ex tag tawng khaix." }
+      ]
+    }
+  ]
+},
+{
+  "id": 243,
+  "title": "YESUX MAWM RANG DEE MOX EX HEUE",
+  "subtitle": "The Lord’s Our Rock in him We hide (A Shelter in The Time of Storm)",
+  "key": null,
+  "meter": null,
+  "verses": [
+    {
+      "verseNo": 1,
+      "lines": [
+        { "main": "Ye sux mawh Rang dee mox ex heue, Mawh dee een" },
+        { "main": "rhawm yam phlu bhaung ting, Ceu ang mhawm ang pon chux" },
+        { "main": "tan heue, Mawh dee een rhawm yam phlu bhaung ting." },
+        { "main": "O Ye sux mawh Rang Ting ka daux praix khi thawm," },
+        { "main": "Daux praix khi rhawm, daux praix khi rhawm, O Ye sux mawh Rang Ting" },
+        { "main": "ka daux praix khi rhawm, Mawh dee een rhawm yam phlu bhaung ting." }
+      ]
+    },
+    {
+      "verseNo": 2,
+      "lines": [
+        { "main": "Mawh veei pon ngaix pa tie pon sawm, Mawh dee een" },
+        { "main": "rhawm yam phlu bhaung ting, Ang koe dee lhat kheu pa" },
+        { "main": "koeng tan, Mawh dee een rhawm yam phlu bhaung ting." },
+        { "main": "O Ye sux mawh Rang Ting ka daux praix khi thawm," },
+        { "main": "Daux praix khi rhawm, daux praix khi rhawm, O Ye sux mawh Rang Ting" },
+        { "main": "ka daux praix khi rhawm, Mawh dee een rhawm yam phlu bhaung ting." }
+      ]
+    },
+    {
+      "verseNo": 3,
+      "lines": [
+        { "main": "Bhaung ting mai lhiex vung viang mai ex, Mawh dee een" },
+        { "main": "rhawm yam phlu bhaung ting, Ex ang gwieh khaing dee een" },
+        { "main": "rhawm ex, Mawh dee een rhawm yam phlu bhaung ting." },
+        { "main": "O Ye sux mawh Rang Ting ka daux praix khi thawm," },
+        { "main": "Daux praix khi rhawm, daux praix khi rhawm, O Ye sux mawh Rang Ting" },
+        { "main": "ka daux praix khi rhawm, Mawh dee een rhawm yam phlu bhaung ting." }
+      ]
+    },
+    {
+      "verseNo": 4,
+      "lines": [
+        { "main": "O Rang Ting dee een rhawm mhawm eue, Mawh dee een" },
+        { "main": "rhawm yam phlu bhaung ting, O yuh Cao Teem ex leeing" },
+        { "main": "ju heue, Mawh dee een rhawm yam phlu bhaung ting." },
+        { "main": "O Ye sux mawh Rang Ting ka daux praix khi thawm," },
+        { "main": "Daux praix khi rhawm, daux praix khi rhawm, O Ye sux mawh Rang Ting" },
+        { "main": "ka daux praix khi rhawm, Mawh dee een rhawm yam phlu bhaung ting." }
       ]
     }
   ]
 }
+
 
 ]
