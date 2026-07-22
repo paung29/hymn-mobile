@@ -12,11 +12,13 @@ class ResponsiveReading {
   });
 
   factory ResponsiveReading.fromJson(Map<String, dynamic> json) {
-    return ResponsiveReading(
-      id: json['id'],
-      name: json['name'],
-      title: json['title'],
-      verse: List<String>.from(json['verse']),
-    );
-  }
+  return ResponsiveReading(
+    id: json['id'] is int ? json['id'] : int.tryParse('${json['id']}') ?? 0,
+    name: json['name']?.toString() ?? '',
+    title: json['title']?.toString() ?? '',
+    verse: (json['verse'] as List<dynamic>? ?? [])
+        .map((e) => e?.toString() ?? '')
+        .toList(),
+  );
+}
 }

@@ -18,15 +18,15 @@ class Song {
   });
 
   factory Song.fromJson(Map<String, dynamic> json) => Song(
-        id: json['id'] as int,
-        title: json['title'] as String,
-        subtitle: json['subtitle'] as String?,
-        key: json['key'] as String?,      // <-- now directly "key"
-        meter: json['meter'] as String?,
-        verses: (json['verses'] as List<dynamic>? ?? [])
-            .map((v) => Verse.fromJson(v as Map<String, dynamic>))
-            .toList(),
-      );
+  id: json['id'] is int ? json['id'] : int.tryParse('${json['id']}') ?? 0,
+  title: json['title']?.toString() ?? '',
+  subtitle: json['subtitle']?.toString(),
+  key: json['key']?.toString(),
+  meter: json['meter']?.toString(),
+  verses: (json['verses'] as List<dynamic>? ?? [])
+      .map((v) => Verse.fromJson(v as Map<String, dynamic>))
+      .toList(),
+);
 
   /// If your file is a JSON array: [ {song1}, {song2} ]
   static List<Song> listFromJson(dynamic data) {

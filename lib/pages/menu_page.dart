@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:hymn_song/data_save.dart';
 import 'package:hymn_song/model/song.dart';
+import 'package:hymn_song/pages/about_this_app.dart';
+import 'package:hymn_song/pages/support_page.dart';
 import 'package:hymn_song/utils/colors_data.dart';
 
 class MenuPage extends StatefulWidget {
@@ -88,12 +90,12 @@ class _MenuPageState extends State<MenuPage> {
               ),
             ),
           const SizedBox(height: 18),
-          _sectionHeader("Theme"),
+          _sectionHeader("About"),
           _simpleTile(
-            icon: Icons.dark_mode_outlined,
-            title: "Change Theme",
+            icon: Icons.groups,
+            title: "Special Thanks",
             onTap: () {
-              // TODO: theme switch
+              Navigator.push(context, MaterialPageRoute(builder: (_) => SupportersPage()));
             },
           ),
           const SizedBox(height: 18),
@@ -102,7 +104,7 @@ class _MenuPageState extends State<MenuPage> {
             icon: Icons.mail,
             title: "From a promise to a purpose",
             onTap: () {
-              // TODO: Navigator.push(context, MaterialPageRoute(builder: (_) => AboutThisApp()));
+              Navigator.push(context, MaterialPageRoute(builder: (_) => AboutThisApp()));
             },
           ),
         ],
